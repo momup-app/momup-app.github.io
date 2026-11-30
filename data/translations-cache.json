@@ -809,77 +809,11 @@
   "uk": "Бібліотека Марка Твена / ЦБС району (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin",
   "ru": "Библиотека Марка Твена / Центральная районная библиотека (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin"
  },
- "30903ee48922f5b6": {
-  "en": "City West Music School",
-  "de": "Musikschule City West",
-  "uk": "Міська Західна музична школа (Musikschule City West)",
-  "ru": "Музыкальная школа Сити Вест (Musikschule City West)"
- },
- "839dc6ad9e9ca0af": {
-  "en": "Schwartzsche Villa, Grunewaldstraße 55, 12165 Berlin",
-  "de": "Schwartzsche Villa, Grunewaldstraße 55, 12165 Berlin",
-  "uk": "Вілла Шварцше, Grunewaldstraße 55, 12165 Berlin",
-  "ru": "Вилла Шварцше, Grunewaldstraße 55, 12165 Berlin"
- },
  "0577e5ae07ab9342": {
   "en": "Anna Seghers Library in the Linden Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
   "de": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
   "uk": "Бібліотека Анни Зегерс у Linden Center Hohenschönhausen (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin",
   "ru": "Библиотека Анны Зегерс в Линден-центре Хоэншёнхаузен (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin"
- },
- "9f40a055fe162e71": {
-  "en": "The Goldfinch from Steglitz",
-  "de": "Der Stieglitz von Steglitz",
-  "uk": "Щиголь зі Штегліца",
-  "ru": "Щегол из Стеглица"
- },
- "2d282a54c7058e19": {
-  "en": "Department of Culture Steglitz-Zehlendorf",
-  "de": "Fachbereich Kultur Steglitz-Zehlendorf",
-  "uk": "Департамент культури Штегліц-Целендорф (Fachbereich Kultur Steglitz-Zehlendorf)",
-  "ru": "Департамент культуры Штеглиц-Целендорфа (Fachbereich Kultur Steglitz-Zehlendorf)"
- },
- "fef33e7f80e18d4e": {
-  "en": "Mouse concert – children play for children",
-  "de": "Mauskonzert – Kinder spielen für Kinder",
-  "uk": "Мишачий концерт – діти грають для дітей",
-  "ru": "Мышиный концерт – дети играют для детей"
- },
- "16190fda740c7a2a": {
-  "en": "Rathaus Schmargendorf Ursula-Mamlok-Saal, Berkaer Platz 1, 14199 Berlin",
-  "de": "Rathaus Schmargendorf Ursula-Mamlok-Saal, Berkaer Platz 1, 14199 Berlin",
-  "uk": "Rathaus Schmargendorf Ursula-Mamlok-Saal, Berkaer Platz 1, 14199 Berlin",
-  "ru": "Ратхаус Шмаргендорф Урсула-Мамлок-Заал, Berkaer Platz 1, 14199 Berlin"
- },
- "f85e409a806ce975": {
-  "en": "Christmas crafts with Maike Dölp",
-  "de": "Weihnachtsbasteln mit Maike Dölp",
-  "uk": "Різдвяні вироби з Майке Дольп",
-  "ru": "Рождественские поделки с Майке Дёлп"
- },
- "8bde6768960e407e": {
-  "en": "Gelli Plate Image Transfer",
-  "de": "Gelli-Platten-Bildübertragung",
-  "uk": "Передача зображень на пластину Gelli",
-  "ru": "Передача изображений с пластин Gelli"
- },
- "8d0de68fee8a9d58": {
-  "en": "Reading magic",
-  "de": "Lesezauber",
-  "uk": "Магія читання",
-  "ru": "Чтение магии"
- },
- "c9b3cc23215e21c7": {
-  "en": "Christmas workshop with Meike Dölp",
-  "de": "Weihnachtsworkshop mit Meike Dölp",
-  "uk": "Різдвяна майстерня з Майке Дольп",
-  "ru": "Рождественский мастер-класс с Майке Дёлп"
- },
- "c660f57f55b18343": {
-  "en": "The Fairy Tale Suitcase – A journey through immersive fairy tale worlds",
-  "de": "Der Märchenkoffer – Eine Reise durch immersive Märchenwelten",
-  "uk": "Казкова валіза – подорож захоплюючими казковими світами",
-  "ru": "Сказочный чемодан – путешествие по захватывающим сказочным мирам."
  },
  "3aa15bc6217a9bdc": {
   "en": "Picture book cinema in the Tempelhof library",
@@ -1402,5 +1336,23 @@
   "de": "Großes Weihnachtsbasteln in der Gottfried-Benn-Bibliothek",
   "uk": "Великі різдвяні вироби в бібліотеці Готфріда Бенна",
   "ru": "Большие рождественские поделки в библиотеке Готфрида Бенна"
+ },
+ "eab33d9c47202504": {
+  "en": "Reading club for children",
+  "de": "Leseclub für Kinder",
+  "uk": "Читальний клуб для дітей",
+  "ru": "Детский читальный клуб"
+ },
+ "a81d2ba543dbd46e": {
+  "en": "Yallah-License",
+  "de": "Yallah-Lizenz",
+  "uk": "Ліцензія Yallah",
+  "ru": "Yallah-Лицензия"
+ },
+ "3f422a66652ffd83": {
+  "en": "Playgroup",
+  "de": "Krabbelgruppe",
+  "uk": "Ігрова група",
+  "ru": "Игровая группа"
  }
 }
