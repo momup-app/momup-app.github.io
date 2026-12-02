@@ -26,15 +26,6 @@
   "homepage": "https://www.berlin.de/stadtbibliothek-reinickendorf/lesen-lernen/artikel.1208986.php#Vorlesestunden",
   "seen": "2026-11-30"
  },
- "156876": {
-  "place": "Zitadelle Spandau",
-  "street": "Am Juliusturm 64",
-  "city": "13599 Berlin",
-  "organizer": "Fachbereich Kultur",
-  "district": "Spandau",
-  "homepage": "https://www.zitadelle-berlin.de/newsletter-bestellen/",
-  "seen": "2026-11-01"
- },
  "157566": {
   "place": "Gottfried-Benn-Bibliothek",
   "street": "Nentershäuser Platz 1",
@@ -78,7 +69,7 @@
   "organizer": "Humboldt-Bibliothek",
   "district": "Reinickendorf",
   "homepage": "https://www.berlin.de/stadtbibliothek-reinickendorf/angebote/humbot-coding-space/artikel.830939.php",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "193425": {
   "place": "Philipp-Schaeffer-Bibliothek",
@@ -114,7 +105,7 @@
   "organizer": "Humboldt-Bibliothek",
   "district": "Reinickendorf",
   "homepage": "https://www.berlin.de/stadtbibliothek-reinickendorf/angebote/artikel.1254851.php",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "223560": {
   "place": "Stadtteilbibliothek Reinickendorf- West",
@@ -123,7 +114,7 @@
   "organizer": "Stadtteilbibliothek Reinickendorf-West",
   "district": "Reinickendorf",
   "homepage": "https://www.berlin.de/stadtbibliothek-reinickendorf/lesen-lernen/artikel.1208986.php#Vorlesestunden",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "223797": {
   "place": "Egon-Erwin-Kisch-Bibliothek",
@@ -150,7 +141,7 @@
   "organizer": "Stadtbibliothek Tempelhof-Schöneberg",
   "district": "Tempelhof-Schöneberg",
   "homepage": "https://www.berlin.de/stadtbibliothek-tempelhof-schoeneberg/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "233107": {
   "place": "Ingeborg-Drewitz-Bibliothek",
@@ -195,7 +186,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bibliothek-am-luisenbad/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "233290": {
   "place": "Bibliothek am Luisenbad",
@@ -204,7 +195,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bibliothek-am-luisenbad/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "233446": {
   "place": "Kurt-Tucholsky-Bibliothek",
@@ -231,7 +222,7 @@
   "organizer": "Stadtteilzentrum Kaulsdorf",
   "district": "Marzahn-Hellersdorf",
   "homepage": "https://www.ev-mittendrin.de/stadtteilzentrum-kaulsdorf/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "239014": {
   "place": "Gottfried-Benn-Bibliothek",
@@ -267,7 +258,7 @@
   "organizer": "Gottfried-Benn-Bibliothek",
   "district": "Steglitz-Zehlendorf",
   "homepage": "https://www.berlin.de/stadtbibliothek-steglitz-zehlendorf/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "240049": {
   "place": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
@@ -294,7 +285,7 @@
   "organizer": "Heinrich-Böll-Bibliothek",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-11-05"
+  "seen": "2026-12-02"
  },
  "241717": {
   "place": "Heinrich-Böll-Bibliothek",
@@ -312,7 +303,7 @@
   "organizer": "Wolfdietrich-Schnurre-Bibliothek",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "241924": {
   "place": "Wolfdietrich-Schnurre-Bibliothek",
@@ -375,7 +366,7 @@
   "organizer": "Stadtteilbibliothek Buch",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "245992": {
   "place": "Heinrich-Böll-Bibliothek",
@@ -393,7 +384,7 @@
   "organizer": "Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "247045": {
   "place": "Gertrud-Junge-Bibliothek",
@@ -519,7 +510,7 @@
   "organizer": "Stadtbibliothek Steglitz-Zehlendorf",
   "district": "Steglitz-Zehlendorf",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "256162": {
   "place": "Ingeborg-Drewitz-Bibliothek",
@@ -528,7 +519,7 @@
   "organizer": "Stadtbibliothek Steglitz-Zehlendorf",
   "district": "Steglitz-Zehlendorf",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "256180": {
   "place": "Ingeborg-Drewitz-Bibliothek",
@@ -591,7 +582,7 @@
   "organizer": "Stadtbibliothek Neukölln",
   "district": "Neukölln",
   "homepage": "https://www.berlin.de/stadtbibliothek-neukoelln",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "265207": {
   "place": "Kurt-Tucholsky-Bibliothek",
@@ -600,7 +591,7 @@
   "organizer": "Amt für Weiterbildung und Kultur, Kurt-Tucholsky-Bibliothek",
   "district": "Pankow",
   "homepage": "https://kiezundkurt.de/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "266140": {
   "place": "Gertrud-Haß-Bibliothek",
@@ -645,7 +636,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bibliothek-tiergarten-sued/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "266521": {
   "place": "Stadtteilbibliothek Erich Weinert",
@@ -672,7 +663,7 @@
   "organizer": "Stadtteilbibliothek \"Erich Weinert\"",
   "district": "Marzahn-Hellersdorf",
   "homepage": "https://www.berlin.de/bibliotheken-mh/bibliotheken/stadtteilbibliothek-erich-weinert/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "266815": {
   "place": "Gertrud-Junge-Bibliothek",
@@ -681,7 +672,7 @@
   "organizer": "Stadtbibliothek Neukölln",
   "district": "Neukölln",
   "homepage": "https://www.berlin.de/stadtbibliothek-neukoelln",
-  "seen": "2026-11-19"
+  "seen": "2026-12-02"
  },
  "267328": {
   "place": "Bibliothek am Wasserturm",
@@ -690,7 +681,7 @@
   "organizer": "Bibliothek am Wasserturm",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "267748": {
   "place": "Stadtteilbibliothek Frohnau",
@@ -753,7 +744,7 @@
   "organizer": "Stadtbibliothek Neukölln",
   "district": "Neukölln",
   "homepage": "https://www.berlin.de/stadtbibliothek-neukoelln",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "269644": {
   "place": "Heinrich-Böll-Bibliothek",
@@ -780,7 +771,7 @@
   "organizer": "Familienbüro Lichtenberg",
   "district": "Lichtenberg",
   "homepage": "https://familienbuero-lichtenberg.de/",
-  "seen": "2026-11-27"
+  "seen": "2026-12-02"
  },
  "270247": {
   "place": "Wolfdietrich-Schnurre-Bibliothek",
@@ -798,7 +789,7 @@
   "organizer": "Stadtteilbibliothek Buch",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "270517": {
   "place": "Wolfdietrich-Schnurre-Bibliothek",
@@ -879,7 +870,7 @@
   "organizer": "Lesewelt Berlin e. V.",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "272446": {
   "place": "Heinrich-Schulz- Bibliothek",
@@ -924,7 +915,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bibliothek-am-luisenbad/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "274156": {
   "place": "Stadtteilzentrum Kaulsdorf",
@@ -951,7 +942,7 @@
   "organizer": "Janusz- Korczak-Bibliothek",
   "district": "Pankow",
   "homepage": "https://www.berlin.de/stadtbibliothek-pankow/bibliotheken/janusz-korczak-bibliothek/veranstaltungen-1613496.php",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "275323": {
   "place": "Gottfried-Benn-Bibliothek",
@@ -960,7 +951,7 @@
   "organizer": "Gottfried-Benn-Bibliothek",
   "district": "Steglitz-Zehlendorf",
   "homepage": "https://www.berlin.de/stadtbibliothek-steglitz-zehlendorf/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "275653": {
   "place": "Kulturhaus Karlshorst",
@@ -978,7 +969,7 @@
   "organizer": "Mittelpunktbibliothek \"Ehm Welk\"",
   "district": "Marzahn-Hellersdorf",
   "homepage": "https://www.berlin.de/bibliotheken-mh/angebote/makerspace-in-der-ehm-welk-bibliothek-1601014.php",
-  "seen": "2026-11-30"
+  "seen": "2026-12-02"
  },
  "275908": {
   "place": "Ingeborg-Drewitz-Bibliothek",
@@ -1005,7 +996,7 @@
   "organizer": "Bibliothek \"Heinrich von Kleist\"",
   "district": "Marzahn-Hellersdorf",
   "homepage": "https://www.berlin.de/bibliotheken-mh/aktuelles/veranstaltungen/bastelnachmittag-in-der-heinrich-von-kleist-bibliothek-1638379.php",
-  "seen": "2026-11-05"
+  "seen": "2026-12-02"
  },
  "276085": {
   "place": "Heinrich-Schulz- Bibliothek",
@@ -1014,7 +1005,7 @@
   "organizer": "Heinrich-Schulz- Bibliothek",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "276091": {
   "place": "Ingeborg-Bachmann-Bibliothek (Stadtteilbibliothek West)",
@@ -1023,7 +1014,7 @@
   "organizer": "Lesewelt Berlin e. V.",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "276097": {
   "place": "Johanna-Moosdorf- Bibliothek (Stadtteil- bibliothek Neuwestend)",
@@ -1032,7 +1023,7 @@
   "organizer": "Lesewelt Berlin e. V.",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "276361": {
   "place": "Kurt-Tucholsky-Bibliothek",
@@ -1059,7 +1050,7 @@
   "organizer": "Lesewelt Berlin e. V.",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "276910": {
   "place": "Dietrich-Bonhoeffer-Bibliothek",
@@ -1068,7 +1059,7 @@
   "organizer": "Lesewelt Berlin e. V.",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "276913": {
   "place": "Eberhard-Alexander-Burgh-Bibliothek",
@@ -1095,7 +1086,7 @@
   "organizer": "Kulturhaus Spandau",
   "district": "Spandau",
   "homepage": "http://www.kulturhaus-spandau.de",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "277576": {
   "place": "Dietrich-Bonhoeffer-Bibliothek",
@@ -1167,7 +1158,7 @@
   "organizer": "Jugendamt Berlin-Lichtenberg",
   "district": "Lichtenberg",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "281566": {
   "place": "Gertrud-Haß-Bibliothek",
@@ -1203,7 +1194,7 @@
   "organizer": "Stadtbibliothek Charlottenburg-Wilmersdorf",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "282772": {
   "place": "Bibliothek Marienfelde",
@@ -1266,7 +1257,7 @@
   "organizer": "Stadtbibliothek Tempelhof-Schöneberg",
   "district": "Tempelhof-Schöneberg",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "284587": {
   "place": "Philipp-Schaeffer-Bibliothek",
@@ -1374,7 +1365,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/schiller-bibliothek-mit-hugojugendmedienetage/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "285673": {
   "place": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
@@ -1599,7 +1590,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bruno-loesche-bibliothek/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "287131": {
   "place": "Bibliothek Tiergarten-Süd",
@@ -1608,7 +1599,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bibliothek-tiergarten-sued/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "287134": {
   "place": "Schiller-Bibliothek",
@@ -1617,7 +1608,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/schiller-bibliothek-mit-hugojugendmedienetage/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "287890": {
   "place": "Adolf-Reichwein-Bibliothek (im Rathaus Schmargendorf)",
@@ -1626,7 +1617,7 @@
   "organizer": "Adolf-Reichwein-Bibliothek",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "287923": {
   "place": "Ingeborg-Drewitz-Bibliothek",
@@ -1653,7 +1644,7 @@
   "organizer": "Stadtbibliothek Neukölln",
   "district": "Neukölln",
   "homepage": "https://www.berlin.de/stadtbibliothek-neukoelln/bibliotheken/gertrud-junge-bibliothek/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "288284": {
   "place": "Gertrud-Junge-Bibliothek",
@@ -1716,7 +1707,7 @@
   "organizer": "Stadtteilbibliothek Lankwitz",
   "district": "Steglitz-Zehlendorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "288623": {
   "place": "Stadtteilbibliothek Lankwitz",
@@ -1734,7 +1725,7 @@
   "organizer": "Stadtteilbibliothek Karow",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "289088": {
   "place": "Stadtteilbibliothek Reinickendorf- West",
@@ -1752,7 +1743,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bezirkszentralbibliothek-philipp-schaeffer/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "289121": {
   "place": "Bibliothek am Luisenbad",
@@ -1761,7 +1752,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bibliothek-am-luisenbad/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "289127": {
   "place": "Schiller-Bibliothek",
@@ -1770,7 +1761,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/schiller-bibliothek-mit-hugojugendmedienetage/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "289133": {
   "place": "Bruno-Lösche-Bibliothek",
@@ -1779,7 +1770,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bruno-loesche-bibliothek/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "289145": {
   "place": "Kurt-Tucholsky-Bibliothek",
@@ -1797,7 +1788,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bibliothek-tiergarten-sued/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "289454": {
   "place": "Familienzentrum Jungfernheide",
@@ -1878,7 +1869,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/schiller-bibliothek-mit-hugojugendmedienetage/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "289805": {
   "place": "Schiller-Bibliothek",
@@ -1887,7 +1878,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/schiller-bibliothek-mit-hugojugendmedienetage/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "289859": {
   "place": "Bibliothek Lichtenrade",
@@ -1905,7 +1896,7 @@
   "organizer": "Stadtbibliothek Tempelhof-Schöneberg",
   "district": "Tempelhof-Schöneberg",
   "homepage": "",
-  "seen": "2026-11-19"
+  "seen": "2026-12-02"
  },
  "289889": {
   "place": "Familienzentrum Zukunftshaus Wedding",
@@ -1961,15 +1952,6 @@
   "homepage": "",
   "seen": "2026-11-14"
  },
- "290078": {
-  "place": "Dietrich-Bonhoeffer-Bibliothek",
-  "street": "Brandenburgische Str. 2",
-  "city": "10713 Berlin",
-  "organizer": "Dietrich-Bonhoeffer-Bibliothek",
-  "district": "Charlottenburg-Wilmersdorf",
-  "homepage": "",
-  "seen": "2026-11-01"
- },
  "290174": {
   "place": "Gottfried-Benn-Bibliothek",
   "street": "Nentershäuser Platz 1",
@@ -1977,7 +1959,7 @@
   "organizer": "Gottfried-Benn-Bibliothek",
   "district": "Steglitz-Zehlendorf",
   "homepage": "https://www.berlin.de/stadtbibliothek-steglitz-zehlendorf/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "290324": {
   "place": "Gottfried-Benn-Bibliothek",
@@ -2157,7 +2139,7 @@
   "organizer": "Amt für Weiterbildung und Kultur, Kurt-Tucholsky-Bibliothek",
   "district": "Pankow",
   "homepage": "https://kiezundkurt.de/",
-  "seen": "2026-11-05"
+  "seen": "2026-12-02"
  },
  "291631": {
   "place": "Heinrich-Schulz- Bibliothek",
@@ -2166,7 +2148,7 @@
   "organizer": "Heinrich-Schulz- Bibliothek",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "291661": {
   "place": "Stadtteilbibliothek Halemweg",
@@ -2175,7 +2157,7 @@
   "organizer": "Stadtbibliothek Charlottenburg-Wilmersdorf",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-11-27"
+  "seen": "2026-12-02"
  },
  "291664": {
   "place": "Dietrich-Bonhoeffer-Bibliothek",
@@ -2202,7 +2184,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bezirkszentralbibliothek-philipp-schaeffer/",
-  "seen": "2026-11-27"
+  "seen": "2026-12-02"
  },
  "291943": {
   "place": "Kiezanker 36 Familien und Nachbarschaftszentrum",
@@ -2211,7 +2193,7 @@
   "organizer": "Familienbibliothek Else Ury – Pop-Up-Else",
   "district": "Friedrichshain-Kreuzberg",
   "homepage": "https://www.berlin.de/stadtbibliothek-friedrichshain-kreuzberg/bibliotheken/",
-  "seen": "2026-11-12"
+  "seen": "2026-12-02"
  },
  "292063": {
   "place": "Bezirkszentralbibliothek Pablo Neruda",
@@ -2436,7 +2418,7 @@
   "organizer": "Bibliothek am Wasserturm",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-11-27"
+  "seen": "2026-12-02"
  },
  "294034": {
   "place": "Amerika-Gedenkbibliothek",
@@ -2571,7 +2553,7 @@
   "organizer": "Bibliothek am Wasserturm",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "294490": {
   "place": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"",
@@ -2625,7 +2607,7 @@
   "organizer": "Stadtbibliothek Charlottenburg-Wilmersdorf",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "294691": {
   "place": "Anton-Saefkow-Bibliothek",
@@ -2707,15 +2689,6 @@
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
   "seen": "2026-11-02"
- },
- "295166": {
-  "place": "Schwartzsche Villa",
-  "street": "Grunewaldstraße 55",
-  "city": "12165 Berlin",
-  "organizer": "Kindertheater „Der große Popolino“, Matthias Goike",
-  "district": "Steglitz-Zehlendorf",
-  "homepage": "",
-  "seen": "2026-11-01"
  },
  "295169": {
   "place": "Schwartzsche Villa",
@@ -2870,15 +2843,6 @@
   "homepage": "",
   "seen": "2026-11-05"
  },
- "295427": {
-  "place": "Heinrich-Schulz- Bibliothek",
-  "street": "Otto-Suhr-Allee 98",
-  "city": "10585 Berlin",
-  "organizer": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-  "district": "Charlottenburg-Wilmersdorf",
-  "homepage": "",
-  "seen": "2026-11-01"
- },
  "295439": {
   "place": "Theater unterm Dach (Interimsspielstätte)",
   "street": "Hinterhaus, 3. OG Schönfließer Straße 7",
@@ -2949,7 +2913,7 @@
   "organizer": "Stadtbibliothek Friedrichshain-Kreuzberg",
   "district": "Friedrichshain-Kreuzberg",
   "homepage": "https://www.berlin.de/stadtbibliothek-friedrichshain-kreuzberg/bibliotheken/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "295538": {
   "place": "Familienbibliothek Else Ury",
@@ -3030,7 +2994,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken/bezirkszentralbibliothek-philipp-schaeffer/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "295838": {
   "place": "Philipp-Schaeffer-Bibliothek",
@@ -3426,7 +3390,7 @@
   "organizer": "Stadtbibliothek Neukölln",
   "district": "Neukölln",
   "homepage": "https://www.berlin.de/stadtbibliothek-neukoelln/bibliotheken/gertrud-hass-bibliothek/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "296681": {
   "place": "Mittelpunktbibliothek Adalbertstraße Wilhelm-Liebknecht-/Namik-Kemal-Bibliothek",
@@ -3516,7 +3480,7 @@
   "organizer": "Stadtbibliothek Tempelhof-Schöneberg",
   "district": "Tempelhof-Schöneberg",
   "homepage": "https://mobilitaetsbildung-berlin.de/malwettbewerb-schulen/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "296849": {
   "place": "Bibliothek am Luisenbad",
@@ -3741,7 +3705,7 @@
   "organizer": "Bildungsverbund Lichtenberg",
   "district": "Lichtenberg",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "297461": {
   "place": "Bibliothek Marienfelde",
@@ -3849,7 +3813,7 @@
   "organizer": "Stadtbibliothek Friedrichshain-Kreuzberg",
   "district": "Friedrichshain-Kreuzberg",
   "homepage": "",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "297605": {
   "place": "Stadtteilbibliothek Friedrich von Raumer",
@@ -3930,7 +3894,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken-und-besuch/schiller-bibliothek/",
-  "seen": "2026-11-26"
+  "seen": "2026-12-02"
  },
  "297734": {
   "place": "Egon-Erwin-Kisch-Bibliothek",
@@ -3939,7 +3903,7 @@
   "organizer": "Egon-Erwin-Kisch-Bibliothek",
   "district": "Lichtenberg",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "298031": {
   "place": "Bodo-Uhse-Bibliothek",
@@ -3948,7 +3912,7 @@
   "organizer": "Lesewelt Berlin e. V.",
   "district": "Lichtenberg",
   "homepage": "https://lesewelt-berlin.org",
-  "seen": "2026-11-19"
+  "seen": "2026-12-02"
  },
  "298076": {
   "place": "Museum Treptow",
@@ -3966,7 +3930,7 @@
   "organizer": "Fachbereich Kultur",
   "district": "Spandau",
   "homepage": "https://www.zitadelle-berlin.de/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "298178": {
   "place": "Gertrud-Junge-Bibliothek",
@@ -4011,7 +3975,7 @@
   "organizer": "Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur",
   "district": "Pankow",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "298268": {
   "place": "Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\"",
@@ -4020,7 +3984,7 @@
   "organizer": "Stadtbibliothek Tempelhof-Schöneberg",
   "district": "Tempelhof-Schöneberg",
   "homepage": "http://www.stb-tempelhof-schoeneberg.de",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "298337": {
   "place": "Heinrich-Böll-Bibliothek",
@@ -4047,7 +4011,7 @@
   "organizer": "Kinderliedermacher Cattu",
   "district": "Steglitz-Zehlendorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "298460": {
   "place": "Kurt-Tucholsky-Bibliothek",
@@ -4083,7 +4047,7 @@
   "organizer": "Stadtbibliothek Berlin-Mitte",
   "district": "Mitte",
   "homepage": "https://www.berlin.de/stadtbibliothek-mitte/bibliotheken-und-besuch/schiller-bibliothek/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "298580": {
   "place": "Stadtteilzentrum Kaulsdorf",
@@ -4111,6 +4075,15 @@
   "district": "Marzahn-Hellersdorf",
   "homepage": "https://www.ev-mittendrin.de/kindercafe/",
   "seen": "2026-12-01"
+ },
+ "298715": {
+  "place": "Stadtteilzentrum Kaulsdorf",
+  "street": "Brodauer Straße 27-29",
+  "city": "12621 Berlin",
+  "organizer": "Stadtteilzentrum Kaulsdorf",
+  "district": "Marzahn-Hellersdorf",
+  "homepage": "https://www.ev-mittendrin.de/stadtteilzentrum-kaulsdorf/",
+  "seen": "2026-12-02"
  },
  "298727": {
   "place": "Heinrich-Schulz- Bibliothek",
@@ -4236,7 +4209,7 @@
   "organizer": "Stadtbibliothek Friedrichshain-Kreuzberg",
   "district": "Friedrichshain-Kreuzberg",
   "homepage": "https://www.berlin.de/stadtbibliothek-friedrichshain-kreuzberg/bibliotheken/mittelpunktbibliothek-wilhelm-liebknecht-namik-kemal/",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "299138": {
   "place": "Humboldt-Bibliothek Tegel",
@@ -4283,6 +4256,15 @@
   "homepage": "",
   "seen": "2026-11-28"
  },
+ "299333": {
+  "place": "Adolf-Reichwein-Bibliothek (im Rathaus Schmargendorf)",
+  "street": "Berkaer Str. 7",
+  "city": "14199 Berlin",
+  "organizer": "Stadtbibliothek Charlottenburg-Wilmersdorf",
+  "district": "Charlottenburg-Wilmersdorf",
+  "homepage": "",
+  "seen": "2026-12-02"
+ },
  "299372": {
   "place": "Janusz- Korczak-Bibliothek",
   "street": "Berliner Straße 120/121",
@@ -4290,7 +4272,7 @@
   "organizer": "Janusz- Korczak-Bibliothek",
   "district": "Pankow",
   "homepage": "https://www.berlin.de/land/kalender/index.php?suchmaske&c=409&v_ort=37556",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "299453": {
   "place": "Heinrich-Schulz- Bibliothek",
@@ -4299,7 +4281,7 @@
   "organizer": "Stadtbibliothek Charlottenburg-Wilmersdorf",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "299456": {
   "place": "Heinrich-Schulz- Bibliothek",
@@ -4308,7 +4290,7 @@
   "organizer": "Stadtbibliothek Charlottenburg-Wilmersdorf",
   "district": "Charlottenburg-Wilmersdorf",
   "homepage": "",
-  "seen": "2026-12-01"
+  "seen": "2026-12-02"
  },
  "299489": {
   "place": "Ludwig – Hoffmann – Quartier,",
