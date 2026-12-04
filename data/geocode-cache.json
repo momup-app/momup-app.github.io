@@ -423,5 +423,13 @@
  "Ludwig – Hoffmann – Quartier,, Berlin": {
   "lat": 52.64144,
   "lng": 13.49058
+ },
+ "Heino-Schmieden-Weg 3, 12683 Berlin": {
+  "lat": 52.5087,
+  "lng": 13.5563
+ },
+ "Brandenburgische Str. 51, 10707 Berlin": {
+  "lat": 52.49395,
+  "lng": 13.30923
  }
 }
