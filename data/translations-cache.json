@@ -749,12 +749,6 @@
   "uk": "Бібліотека Януша-Корчака, Berliner Straße 120/121, 13187 Berlin",
   "ru": "Януш-Корчак-Библиотека, Berliner Straße 120/121, 13187 Berlin"
  },
- "839dc6ad9e9ca0af": {
-  "en": "Schwartzsche Villa, Grunewaldstraße 55, 12165 Berlin",
-  "de": "Schwartzsche Villa, Grunewaldstraße 55, 12165 Berlin",
-  "uk": "Вілла Шварцше, Grunewaldstraße 55, 12165 Berlin",
-  "ru": "Вилла Шварцше, Grunewaldstraße 55, 12165 Berlin"
- },
  "bb6d854a54b3f210": {
   "en": "Makerspace in der Ehm-Welk-Bibliothek",
   "de": "Makerspace in der Ehm-Welk-Bibliothek",
@@ -791,18 +785,6 @@
   "uk": "Райнікендорф-Західна районна бібліотека (Stadtteilbibliothek Reinickendorf- West), Auguste-Viktoria-Allee 29-31, 13403 Berlin",
   "ru": "Районная библиотека Райникендорф-Вест (Stadtteilbibliothek Reinickendorf- West), Auguste-Viktoria-Allee 29-31, 13403 Berlin"
  },
- "4d0b7c1a1217b191": {
-  "en": "Snow white & rose red",
-  "de": "Schneeweißchen & Rosenrot",
-  "uk": "Білосніжно-червона троянда",
-  "ru": "Белоснежный и розово-красный"
- },
- "b3e5525fab65cd5d": {
-  "en": "Transit Theater",
-  "de": "Transittheater",
-  "uk": "Транзитний театр",
-  "ru": "Транзитный Театр"
- },
  "8331ceae9e8d984c": {
   "en": "“Book mice” crawling group",
   "de": "Krabbelgruppe „Büchermäuse“",
@@ -826,66 +808,6 @@
   "de": "Familienbibliothek Else Ury, Glogauer Straße 13, 10999 Berlin",
   "uk": "Familienbibliothek Else Ury, Glogauer Straße 13, 10999 Berlin",
   "ru": "Семейная библиотека Эльзы Ури, Glogauer Straße 13, 10999 Berlin"
- },
- "04448c296f0813a0": {
-  "en": "Family Saturday | Thommi Baake: Crazy & sewn up",
-  "de": "FamilienSamstag | Thommi Baake: Verrückt & zugenäht",
-  "uk": "Сімейна субота | Thommi Baake: Божевільний і зашитий",
-  "ru": "Семейная суббота | Томми Бааке: Сумасшедший и зашитый"
- },
- "933fe3e1af4cbd03": {
-  "en": "Workshop: Creative meets digital for children – making 3D models",
-  "de": "Workshop: Kreativ trifft digital für Kinder – 3D-Modelle basteln",
-  "uk": "Майстер-клас: Creative meets digital для дітей – створення 3D моделей",
-  "ru": "Мастер-класс: Креатив и цифровые технологии для детей – создание 3D-моделей"
- },
- "9e1a3dd9bf50091f": {
-  "en": "Reading with Safak Sengül",
-  "de": "Vorlesen mit Safak Sengül",
-  "uk": "Читання з Сафак Сенгюль",
-  "ru": "Чтение с Сафак Сенгюль"
- },
- "571b87934236107c": {
-  "en": "ScienceLab - experimental workshops for curious children during Advent in the Schöneberg Library",
-  "de": "ScienceLab - Experimentier-Workshops für neugierige Kinder im Advent in der Bibliothek Schöneberg",
-  "uk": "ScienceLab - експериментальні майстерні для допитливих дітей під час Адвенту в бібліотеці Шенеберга",
-  "ru": "ScienceLab - экспериментальные мастер-классы для любознательных детей во время Адвента в библиотеке Шёнеберга"
- },
- "9edb7c6c479b6a39": {
-  "en": "Crafts for Christmas",
-  "de": "Basteln zu Weihnachten",
-  "uk": "Вироби на Різдво",
-  "ru": "Поделки на Рождество"
- },
- "b398665cfe999d66": {
-  "en": "Karow district library, Achillesstraße 77, 13125 Berlin",
-  "de": "Stadtteilbibliothek Karow, Achillesstraße 77, 13125 Berlin",
-  "uk": "Карівська районна бібліотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin",
-  "ru": "Каровская районная библиотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin"
- },
- "784ffd0657c49d63": {
-  "en": "Family Saturday | Shadow stage Scuraluna: The little tree",
-  "de": "FamilienSamstag | Schattenbühne Scuraluna : Das Bäumchen",
-  "uk": "Сімейна субота | Стадія тіні Скуралуна: маленьке дерево",
-  "ru": "Семейная суббота | Стадия теней Scraluna: Маленькое деревце"
- },
- "01bd71bf87863cd5": {
-  "en": "Egon Erwin Kisch Library, Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin",
-  "de": "Egon-Erwin-Kisch-Bibliothek, Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin",
-  "uk": "Бібліотека Егона Ервіна Кіша (Egon-Erwin-Kisch-Bibliothek), Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin",
-  "ru": "Библиотека Эгона Эрвина Киша (Egon-Erwin-Kisch-Bibliothek), Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin"
- },
- "6b7ca83298638a19": {
-  "en": "Sewing machine workshop",
-  "de": "Nähmaschinen Workshop",
-  "uk": "Майстерня швейних машин",
-  "ru": "Цех швейных машин"
- },
- "41c4cee16a943333": {
-  "en": "Curtain up for great stories! | Kamishibai Reading Theater",
-  "de": "Vorhang auf für tolle Geschichten! | Kamishibai-Vorlesetheater",
-  "uk": "Підніміть завісу для чудових історій! | Театр читання «Камішибай».",
-  "ru": "Поднимите занавес для отличных историй! | Читающий театр Камисибай"
  },
  "f037fd6c49005dcc": {
   "en": "Advent & Christmas tours at Berlin Zoo",
@@ -917,95 +839,11 @@
   "uk": "Берлінський зоопарк (Tierpark Berlin), Am Tierpark 125, 10319 Berlin",
   "ru": "Берлинский зоопарк (Tierpark Berlin), Am Tierpark 125, 10319 Berlin"
  },
- "738b8583167830c6": {
-  "en": "Keloğlan and die verzauberte Schüssel // Keloğlan and the Magic Bowl",
-  "de": "Keloğlan und die verzauberte Schüssel // Keloğlan und die Magic Bowl",
-  "uk": "Keloğlan and die verzauberte Schüssel // Keloğlan and the Magic Bowl",
-  "ru": "Келоглан и die verzauberte Schüssel // Келоглан и Волшебная чаша"
- },
- "d96bb5befb1737f8": {
-  "en": "ScienceLab - experimental workshops for curious children during Advent in the Tempelhof Library",
-  "de": "ScienceLab - Experimentier-Workshops für neugierige Kinder im Advent in der Bibliothek Tempelhof",
-  "uk": "ScienceLab - експериментальні майстерні для допитливих дітей під час Адвенту в бібліотеці Tempelhof",
-  "ru": "ScienceLab – экспериментальные мастер-классы для любознательных детей во время Адвента в библиотеке Темпельхоф"
- },
  "cfa9293601a3ed9e": {
   "en": "Tempelhof Library “Eva-Maria-Buch-Haus”, Götzstr. 8-12, 12099 Berlin",
   "de": "Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\", Götzstr. 8-12, 12099 Berlin",
   "uk": "Темпельгофська бібліотека “Будинок Єви-Марії-Буха” (Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\"), Götzstr. 8-12, 12099 Berlin",
   "ru": "Библиотека Темпельхоф «Ева-Мария-Бух-Хаус» (Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\"), Götzstr. 8-12, 12099 Berlin"
- },
- "df592af0ee679e7a": {
-  "en": "Workshop “Printing postcards with spices”",
-  "de": "Workshop \"Postkarten drucken mit Gewürzen\"",
-  "uk": "Майстер-клас «Друк листівок зі спеціями»",
-  "ru": "Мастер-класс «Печать открыток со специями»"
- },
- "0727e89e1ca7a3d2": {
-  "en": "Courage Muscle Workshop with Radical Daughters",
-  "de": "Mut Muskel Workshop mit Radikale Töchter",
-  "uk": "Courage Muscle Workshop з Radical Daughters",
-  "ru": "Семинар Courage Muscle с Radical Daughters"
- },
- "e2576cecd18b938c": {
-  "en": "Mark Twain District Central Library",
-  "de": "Bezirkszentralbibliothek \"Mark Twain\"",
-  "uk": "Центральна районна бібліотека імені Марка Твена (Bezirkszentralbibliothek \"Mark Twain\")",
-  "ru": "Центральная районная библиотека Марка Твена (Bezirkszentralbibliothek \"Mark Twain\")"
- },
- "ee824c7345d02ccd": {
-  "en": "Mark Twain Library / District Central Library, Marzahner Promenade 52-54, 12679 Berlin",
-  "de": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek, Marzahner Promenade 52-54, 12679 Berlin",
-  "uk": "Бібліотека Марка Твена / ЦБС району (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin",
-  "ru": "Библиотека Марка Твена / Центральная районная библиотека (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin"
- },
- "d1fcea499e4ef6b0": {
-  "en": "Tinkering Saturdays for families in the Humboldt Library",
-  "de": "Tüftel-Samstage für Familien in der Humboldt-Bibliothek",
-  "uk": "Майстерні суботи для сімей у бібліотеці Гумбольдта",
-  "ru": "Мастерские субботы для всей семьи в библиотеке Гумбольдта"
- },
- "2716401d8d110a56": {
-  "en": "Open chess meeting",
-  "de": "Offener Schachtreff",
-  "uk": "Відкрита шахова зустріч",
-  "ru": "Открытая шахматная встреча"
- },
- "3e3f9d7340d6ff0e": {
-  "en": "open crafts I Christmas crafts",
-  "de": "offenes Basteln I Weihnachtsbastelei",
-  "uk": "відкриті вироби I Різдвяні вироби",
-  "ru": "открываем поделки I новогодние поделки"
- },
- "be437ea7025968b3": {
-  "en": "Egon Erwin Kisch Library, Frankfurter Allee 149, 10365 Berlin",
-  "de": "Egon-Erwin-Kisch-Bibliothek, Frankfurter Allee 149, 10365 Berlin",
-  "uk": "Бібліотека Егона Ервіна Кіша (Egon-Erwin-Kisch-Bibliothek), Frankfurter Allee 149, 10365 Berlin",
-  "ru": "Библиотека Эгона Эрвина Киша (Egon-Erwin-Kisch-Bibliothek), Frankfurter Allee 149, 10365 Berlin"
- },
- "881f6695c7aeac4b": {
-  "en": "Christmas in the Biesdorf district center",
-  "de": "Weihnachten im Stadtteilzentrum Biesdorf",
-  "uk": "Різдво в райцентрі Бісдорф",
-  "ru": "Рождество в райцентре Бисдорф"
- },
- "1e5e38522049c67a": {
-  "en": "BALL e.V. Biesdorf district center",
-  "de": "BALL e.V. Stadtteilzentrum Biesdorf",
-  "uk": "BALL e.V. Районний центр Бісдорф (BALL e.V. Stadtteilzentrum Biesdorf)",
-  "ru": "БАЛЛ э.В. Районный центр Бисдорфа (BALL e.V. Stadtteilzentrum Biesdorf)"
- },
- "0178d9ad950bf50a": {
-  "en": "BALL e.V. STZ Biesdorf - historical horse stable, Heino-Schmieden-Weg 3, 12683 Berlin",
-  "de": "BALL e.V. STZ Biesdorf - Historischer Pferdestall, Heino-Schmieden-Weg 3, 12683 Berlin",
-  "uk": "BALL e.V. STZ Biesdorf - історична конюшня (BALL e.V. STZ Biesdorf - Historischer Pferdestall), Heino-Schmieden-Weg 3, 12683 Berlin",
-  "ru": "БАЛЛ э.В. СТЗ Бисдорф - историческая конюшня (BALL e.V. STZ Biesdorf - Historischer Pferdestall), Heino-Schmieden-Weg 3, 12683 Berlin"
- },
- "6d5ea3e735fb6ab9": {
-  "en": "Creative craft meeting with Carla",
-  "de": "Kreativer Basteltreff mit Carla",
-  "uk": "Творча рукодільна зустріч з Карлою",
-  "ru": "Творческая встреча с Карлой"
  },
  "0577e5ae07ab9342": {
   "en": "Anna Seghers Library in the Linden Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
@@ -1013,71 +851,11 @@
   "uk": "Бібліотека Анни Зегерс у Linden Center Hohenschönhausen (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin",
   "ru": "Библиотека Анны Зегерс в Линден-центре Хоэншёнхаузен (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin"
  },
- "cdb184b4105c52a7": {
-  "en": "Storytime with the Kamishibai",
-  "de": "Erzählzeit mit dem Kamishibai",
-  "uk": "Історія з Камішибаєм",
-  "ru": "История с Камишибаем"
- },
- "67dd74b0a5f43ed2": {
-  "en": "Anna Seghers Library, Linden Center Hohenschönhausen, Friends of the Lichtenberger Libraries e. v.",
-  "de": "Anna-Seghers-Bibliothek, Linden-Center Hohenschönhausen, Förderkreis der Lichtenberger Bibliotheken e. V.",
-  "uk": "Бібліотека Анни Зегерс, Лінден-Центр Хохеншонгаузен, Друзі бібліотек Ліхтенбергера e. v. (Anna-Seghers-Bibliothek, Linden-Center Hohenschönhausen, Förderkreis der Lichtenberger Bibliotheken e. V.)",
-  "ru": "Библиотека Анны Зегерс, Линден-центр Хоэншёнхаузен, Друзья библиотек Лихтенбергера e. в. (Anna-Seghers-Bibliothek, Linden-Center Hohenschönhausen, Förderkreis der Lichtenberger Bibliotheken e. V.)"
- },
- "520e18ba0f5d20b7": {
-  "en": "Writing workshop for young people",
-  "de": "Schreibwerkstatt für Jugendliche",
-  "uk": "Майстер-клас з письма для молоді",
-  "ru": "Письменный мастер-класс для молодежи."
- },
- "3ab48adc235344cb": {
-  "en": "Mark Twain Library / District Central Library, Artothek Marzahner Promenade 52-54, 12679 Berlin",
-  "de": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek, Artothek Marzahner Promenade 52-54, 12679 Berlin",
-  "uk": "Бібліотека Марка Твена / ЦБС району (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Artothek Marzahner Promenade 52-54, 12679 Berlin",
-  "ru": "Библиотека Марка Твена / Центральная районная библиотека (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Artothek Marzahner Promenade 52-54, 12679 Berlin"
- },
- "06fb878557130f54": {
-  "en": "Craft workshop “Christmas tree decorations”",
-  "de": "Bastel-Workshop „Weihnachtsbaumschmuck“",
-  "uk": "Майстер-клас «Ялинкові прикраси»",
-  "ru": "Ремесленная мастерская «Елочные украшения»"
- },
  "b3ea79f165af4dd9": {
   "en": "Anton Saefkow Library, Anton-Saefkow-Platz 14, 10369 Berlin",
   "de": "Anton-Saefkow-Bibliothek, Anton-Saefkow-Platz 14, 10369 Berlin",
   "uk": "Бібліотека Антона Сафкова (Anton-Saefkow-Bibliothek), Anton-Saefkow-Platz 14, 10369 Berlin",
   "ru": "Библиотека Антона Саефкова (Anton-Saefkow-Bibliothek), Anton-Saefkow-Platz 14, 10369 Berlin"
- },
- "4acda5752cd49d0b": {
-  "en": "Freedom by Sybille Hein: A musical reading for families",
-  "de": "Freiheit von Sybille Hein: Eine musikalische Lesung für Familien",
-  "uk": "«Свобода», Сібілла Гайн: музичне читання для сімей",
-  "ru": "«Свобода» Сибиллы Хейн: Музыкальное чтение для всей семьи"
- },
- "9b3d422cf8dd97f3": {
-  "en": "Pankow City Library",
-  "de": "Stadtbibliothek Pankow",
-  "uk": "Панківська міська бібліотека (Stadtbibliothek Pankow)",
-  "ru": "Городская библиотека Панкова (Stadtbibliothek Pankow)"
- },
- "0c75953551ec2f13": {
-  "en": "Advent concert – Flitzebogen & Wilmersdorfer matches",
-  "de": "Adventskonzert – Flitzebögen & Wilmersdorfer Streichhölzer",
-  "uk": "Адвент-концерт – матчі Flitzebogen & Wilmersdorfer",
-  "ru": "Адвент-концерт – матчи Флитцебогена и Вильмерсдорфера"
- },
- "30903ee48922f5b6": {
-  "en": "City West Music School",
-  "de": "Musikschule City West",
-  "uk": "Міська Західна музична школа (Musikschule City West)",
-  "ru": "Музыкальная школа Сити Вест (Musikschule City West)"
- },
- "de4e7e5d65046b75": {
-  "en": "Church hall of the Evangelical Campus Daniel, Brandenburgische Str. 51, 10707 Berlin",
-  "de": "Kirchsaal des Evangelischen Campuses Daniel, Brandenburgische Str. 51, 10707 Berlin",
-  "uk": "Церковний зал євангельського кампусу Даниїла (Kirchsaal des Evangelischen Campuses Daniel), Brandenburgische Str. 51, 10707 Berlin",
-  "ru": "Церковный зал Евангелического кампуса Даниэль (Kirchsaal des Evangelischen Campuses Daniel), Brandenburgische Str. 51, 10707 Berlin"
  },
  "48003504413907d2": {
   "en": "Dad-child games & fun",
@@ -1450,5 +1228,149 @@
   "de": "Podesthelden: Bilderbuchkino, Kamishibai & Malen, Basteln",
   "uk": "Герої п’єдесталу: кіно з картинками, камішибай і живопис, ремесла",
   "ru": "Герои пьедестала: кинокнига с картинками, камисибай и живопись, поделки."
+ },
+ "0493c16249d6af36": {
+  "en": "FULLY BOOKED! The Schneegenbogen - A scenic participatory reading with live music",
+  "de": "AUSGEBUCHT! Der Schneegenbogen - Eine szenische Mitmach-Lesung mit Live-Musik",
+  "uk": "ПОВНІСТЮ ЗАБРОНЮВАНО! Schneegenbogen – мальовниче читання з живою музикою",
+  "ru": "ПОЛНОСТЬЮ ЗАБРОНИРОВАНО! Шнегенбоген – живописное совместное чтение с живой музыкой."
+ },
+ "29c35b401ccdbb0a": {
+  "en": "Gertrud Haß Library, Alt-Rudow 45, 12357 Berlin",
+  "de": "Gertrud-Haß-Bibliothek, Alt-Rudow 45, 12357 Berlin",
+  "uk": "Бібліотека Гертруди Хас (Gertrud-Haß-Bibliothek), Alt-Rudow 45, 12357 Berlin",
+  "ru": "Библиотека Гертруды Хасса (Gertrud-Haß-Bibliothek), Alt-Rudow 45, 12357 Berlin"
+ },
+ "9cf37dcaba4efebe": {
+  "en": "Craft workshop for families",
+  "de": "Bastelwerkstatt für Familien",
+  "uk": "Майстерня рукоділля для сімей",
+  "ru": "Ремесленная мастерская для всей семьи"
+ },
+ "3ad7524361491e89": {
+  "en": "Kamishibai Storytelling Theater – A celebration for everyone!",
+  "de": "Kamishibai-Erzähltheater – Ein Fest für alle!",
+  "uk": "Театр «Камішибай» – свято для всіх!",
+  "ru": "Театр рассказов Камисибай – праздник для всех!"
+ },
+ "2c69cfb0c0466e3b": {
+  "en": "Familienwerkstatt Code&Play",
+  "de": "Familienwerkstatt Code&Play",
+  "uk": "Familienwerkstatt Code&Play",
+  "ru": "Familienwerkstatt Code&Play"
+ },
+ "32ff943168c81c3b": {
+  "en": "Creative craft meeting with Carla Bertone",
+  "de": "Kreativer Basteltreff mit Carla Bertone",
+  "uk": "Творча реміснича зустріч з Карлою Бертоне",
+  "ru": "Творческая встреча с Карлой Бертоне"
+ },
+ "5c88bc3fa9a33e61": {
+  "en": "Dad and child play afternoon",
+  "de": "Papa und Kind Spielnachmittag",
+  "uk": "Тато і дитина грають вдень",
+  "ru": "Папа и ребенок играют днем"
+ },
+ "8f0a62736d938b94": {
+  "en": "Reading to children in the Hansa Library",
+  "de": "Vorlesen für Kinder in der Hansabibliothek",
+  "uk": "Читання дітям у Ганзейській бібліотеці",
+  "ru": "Чтение детям в библиотеке Ганзы"
+ },
+ "b1b92b5f57a5819c": {
+  "en": "Hansabibliothek, Altonaer Straße 15, 10557 Berlin",
+  "de": "Hansabibliothek, Altonaer Straße 15, 10557 Berlin",
+  "uk": "Ганзабібліотека, Altonaer Straße 15, 10557 Berlin",
+  "ru": "Ганзабиблиотека, Altonaer Straße 15, 10557 Berlin"
+ },
+ "3892861b3d210b64": {
+  "en": "Reading hour with Lesewelt e.V. in the Adolf Reichwein Library",
+  "de": "Vorlesestunde mit Lesewelt e.V. in der Adolf-Reichwein-Bibliothek",
+  "uk": "Година читання з Lesewelt e.V. в бібліотеці Адольфа Райхвайна",
+  "ru": "Час чтения с Lesewelt e.V. в библиотеке Адольфа Райхвайна"
+ },
+ "1b265d6687d8c2ef": {
+  "en": "Adolf Reichwein Library (Schmargendorf Town Hall), Berkaer Platz 1, 14199 Berlin",
+  "de": "Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf), Berkaer Platz 1, 14199 Berlin",
+  "uk": "Бібліотека Адольфа Райхвайна (Ратуша Шмаргендорфа) (Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf)), Berkaer Platz 1, 14199 Berlin",
+  "ru": "Библиотека Адольфа Райхвайна (ратуша Шмаргендорфа) (Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf)), Berkaer Platz 1, 14199 Berlin"
+ },
+ "78a02f1a7c9ac615": {
+  "en": "Library afternoon for the little ones",
+  "de": "Bibliotheksnachmittag für die Kleinsten",
+  "uk": "Бібліотечний полудень для найменших",
+  "ru": "Библиотечный день для самых маленьких"
+ },
+ "50be83cde642eb95": {
+  "en": "Gaming with the Switch 2",
+  "de": "Gaming mit der Switch 2",
+  "uk": "Ігри за допомогою Switch 2",
+  "ru": "Игры с Switch 2"
+ },
+ "d05daa91341f639e": {
+  "en": "Parent consultation hours: cell phone, social media etc. - in the Ingeborg Drewitz Library",
+  "de": "Elternsprechstunde: Handy, Social Media und Co - in der Ingeborg-Drewitz-Bibliothek",
+  "uk": "Години консультацій для батьків: мобільний телефон, соціальні мережі тощо - у бібліотеці Інґеборґ Древіц",
+  "ru": "Часы консультаций для родителей: мобильный телефон, социальные сети и т. д. – в библиотеке Ингеборги Древиц."
+ },
+ "861a789d1ccd3ae6": {
+  "en": "Reading lessons with Lesewelt Berlin e.V. in the Schiller Library",
+  "de": "Vorlesestunden mit Lesewelt Berlin e.V. in der Schiller-Bibliothek",
+  "uk": "Уроки читання з Lesewelt Berlin e.V. в бібліотеці Шиллера",
+  "ru": "Уроки чтения с Lesewelt Berlin e.V. в библиотеке Шиллера"
+ },
+ "20fd2a277c0f0153": {
+  "en": "Story time in the Gottfried Benn Library",
+  "de": "Erzählzeit in der Gottfried-Benn-Bibliothek",
+  "uk": "Час історії в бібліотеці Готфріда Бенна",
+  "ru": "Время историй в библиотеке Готфрида Бенна"
+ },
+ "aaaa266e288fa236": {
+  "en": "Picture book stories for ages 3 and up",
+  "de": "Bilderbuchgeschichten ab 3 Jahren",
+  "uk": "Розповіді з картинок для дітей від 3 років",
+  "ru": "Рассказы в книжках с картинками для детей от 3 лет и старше."
+ },
+ "150ce624c56e49c8": {
+  "en": "Reading lesson from Lesewelt Berlin e.V. for children in the Ingeborg Drewitz Library",
+  "de": "Vorlesestunde von Lesewelt Berlin e.V. für Kinder in der Ingeborg-Drewitz-Bibliothek",
+  "uk": "Урок читання від Lesewelt Berlin e.V. для дітей у бібліотеці Інґеборґ Древіц",
+  "ru": "Урок чтения от Lesewelt Berlin e.V. для детей в библиотеке Ингеборги Древиц"
+ },
+ "142882a8dd8db33c": {
+  "en": "Reading to children in the Kurt Tucholsky Library",
+  "de": "Vorlesen für Kinder in der Kurt-Tucholsky-Bibliothek",
+  "uk": "Читання дітям у Бібліотеці Курта Тухольського",
+  "ru": "Чтение детям в Библиотеке Курта Тухольского"
+ },
+ "406bee30976abf78": {
+  "en": "Reading hour with Lesewelt e.V. in the Eberhard Alexander Burgh Library",
+  "de": "Vorlesestunde mit Lesewelt e.V. in der Eberhard-Alexander-Burgh-Bibliothek",
+  "uk": "Година читання з Lesewelt e.V. в бібліотеці Еберхарда Олександра Берга",
+  "ru": "Час чтения с Lesewelt e.V. в библиотеке Эберхарда Александра Бурга"
+ },
+ "296e691113a0b0cc": {
+  "en": "Eberhard Alexander Burgh Library, Rüdesheimer Str. 14, 14197 Berlin",
+  "de": "Eberhard-Alexander-Burgh-Bibliothek, Rüdesheimer Str. 14, 14197 Berlin",
+  "uk": "Бібліотека Еберхарда Олександра Берга (Eberhard-Alexander-Burgh-Bibliothek), Rüdesheimer Str. 14, 14197 Berlin",
+  "ru": "Библиотека Эберхарда Александра Бурга (Eberhard-Alexander-Burgh-Bibliothek), Rüdesheimer Str. 14, 14197 Berlin"
+ },
+ "626f32059422d40e": {
+  "en": "Reading to children in the library at Luisenbad",
+  "de": "Vorlesen für Kinder in der Bibliothek am Luisenbad",
+  "uk": "Читання дітям у бібліотеці в Luisenbad",
+  "ru": "Чтение детям в библиотеке Луизенбада"
+ },
+ "eab33d9c47202504": {
+  "en": "Reading club for children",
+  "de": "Leseclub für Kinder",
+  "uk": "Читальний клуб для дітей",
+  "ru": "Читальный клуб для детей"
+ },
+ "a81d2ba543dbd46e": {
+  "en": "Yallah-License",
+  "de": "Yallah-Lizenz",
+  "uk": "Yallah-Ліцензія",
+  "ru": "Yallah-Лицензия"
  }
 }
