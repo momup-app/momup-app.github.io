@@ -809,36 +809,6 @@
   "uk": "Familienbibliothek Else Ury, Glogauer Straße 13, 10999 Berlin",
   "ru": "Семейная библиотека Эльзы Ури, Glogauer Straße 13, 10999 Berlin"
  },
- "f037fd6c49005dcc": {
-  "en": "Advent & Christmas tours at Berlin Zoo",
-  "de": "Advents- & Weihnachtstouren im Zoo Berlin",
-  "uk": "Адвент і Різдвяні екскурсії в Берлінському зоопарку",
-  "ru": "Адвент- и рождественские туры в Берлинском зоопарке"
- },
- "312b5b998bf531c3": {
-  "en": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-  "de": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-  "uk": "Берлінський зоопарк, Hardenbergplatz 8, 10787 Berlin",
-  "ru": "Зоопарк Берлина, Hardenbergplatz 8, 10787 Berlin"
- },
- "42298c0cd6ea2688": {
-  "en": "Advent & Christmas tours in the Berlin Zoo",
-  "de": "Advents-& Weihnachtstouren im Tierpark Berlin",
-  "uk": "Адвент і Різдвяні екскурсії в Берлінському зоопарку",
-  "ru": "Адвент- и рождественские туры в Берлинском зоопарке"
- },
- "0809b91029d474cd": {
-  "en": "Tierpark Berlin-Friedrichsfelde GmbH",
-  "de": "Tierpark Berlin-Friedrichsfelde GmbH",
-  "uk": "Tierpark Berlin-Friedrichsfelde GmbH",
-  "ru": "Тирпарк Берлин-Фридрихсфельде ГмбХ"
- },
- "05fe4bf231a7995b": {
-  "en": "Berlin Zoo, Am Tierpark 125, 10319 Berlin",
-  "de": "Tierpark Berlin, Am Tierpark 125, 10319 Berlin",
-  "uk": "Берлінський зоопарк (Tierpark Berlin), Am Tierpark 125, 10319 Berlin",
-  "ru": "Берлинский зоопарк (Tierpark Berlin), Am Tierpark 125, 10319 Berlin"
- },
  "cfa9293601a3ed9e": {
   "en": "Tempelhof Library “Eva-Maria-Buch-Haus”, Götzstr. 8-12, 12099 Berlin",
   "de": "Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\", Götzstr. 8-12, 12099 Berlin",
@@ -857,71 +827,11 @@
   "uk": "Бібліотека Антона Сафкова (Anton-Saefkow-Bibliothek), Anton-Saefkow-Platz 14, 10369 Berlin",
   "ru": "Библиотека Антона Саефкова (Anton-Saefkow-Bibliothek), Anton-Saefkow-Platz 14, 10369 Berlin"
  },
- "48003504413907d2": {
-  "en": "Dad-child games & fun",
-  "de": "Papa-Kind-Spiel & Spaß",
-  "uk": "Тато-дитина ігри та розваги",
-  "ru": "Игры и развлечения для папы и ребенка"
- },
  "cea5767fa608fc53": {
   "en": "Family Center Future House Wedding, Müllerstraße 56 - 58, 13349 Berlin, 13349 Berlin",
   "de": "Familienzentrum Zukunftshaus Wedding, Müllerstraße 56 - 58, 13349 Berlin, 13349 Berlin",
   "uk": "Сімейний центр Future House Wedding (Familienzentrum Zukunftshaus Wedding), Müllerstraße 56 - 58, 13349 Berlin, 13349 Berlin",
   "ru": "Семейный Центр Будущий Дом Свадьба (Familienzentrum Zukunftshaus Wedding), Müllerstraße 56 - 58, 13349 Berlin, 13349 Berlin"
- },
- "25da7adf2db17454": {
-  "en": "“Citadel & Family Sunday” – free of charge",
-  "de": "\"Zitadellen- & FamilienSonntag\" - kostenfrei",
-  "uk": "«Citadel & Family Sunday» – безкоштовно",
-  "ru": "«Цитадель и семейное воскресенье» – бесплатно"
- },
- "24dec11c50a7beeb": {
-  "en": "Department of Culture",
-  "de": "Fachbereich Kultur",
-  "uk": "Управління культури (Fachbereich Kultur)",
-  "ru": "Департамент культуры (Fachbereich Kultur)"
- },
- "63e7babf686374d3": {
-  "en": "Spandau Citadel, Am Juliusturm 64, 13599 Berlin",
-  "de": "Zitadelle Spandau, Am Juliusturm 64, 13599 Berlin",
-  "uk": "Цитадель Шпандау (Zitadelle Spandau), Am Juliusturm 64, 13599 Berlin",
-  "ru": "Цитадель Шпандау (Zitadelle Spandau), Am Juliusturm 64, 13599 Berlin"
- },
- "26583cd28d872f15": {
-  "en": "“Ella, the dragon girl”",
-  "de": "„Ella, das Drachenmädchen“",
-  "uk": "«Елла, дівчина-дракон»",
-  "ru": "«Элла, девочка-дракон»"
- },
- "e884732b427f41b3": {
-  "en": "Tetrapack printing",
-  "de": "Tetrapack-Druck",
-  "uk": "Друк тетрапак",
-  "ru": "Тетрапак печать"
- },
- "98d4db0ebfea590a": {
-  "en": "Museum Sunday: In the airship over Lichtenberg",
-  "de": "Museumssonntag: Im Luftschiff über Lichtenberg",
-  "uk": "Музейна неділя: у дирижаблі над Ліхтенбергом",
-  "ru": "Музейное воскресенье: на дирижабле над Лихтенбергом."
- },
- "9c8adb341c3bd825": {
-  "en": "Department of Museum and History",
-  "de": "Fachbereich Museum und Geschichte",
-  "uk": "Відділ музею та історії (Fachbereich Museum und Geschichte)",
-  "ru": "Департамент музея и истории (Fachbereich Museum und Geschichte)"
- },
- "b9e516abeea2c439": {
-  "en": "Lichtenberg Museum in the town hall, Türrschmidtstr. 24, 10317 Berlin",
-  "de": "Museum Lichtenberg im Stadthaus, Türrschmidtstr. 24, 10317 Berlin",
-  "uk": "Музей Ліхтенберга в ратуші (Museum Lichtenberg im Stadthaus), Türrschmidtstr. 24, 10317 Berlin",
-  "ru": "Музей Лихтенберга в ратуше (Museum Lichtenberg im Stadthaus), Türrschmidtstr. 24, 10317 Berlin"
- },
- "8bba5f220e732554": {
-  "en": "The Fairy Tale Suitcase – A journey through immersive fairy tale worlds: Family workshop fairy tales, dance & digital imagery",
-  "de": "Der Märchenkoffer – Eine Reise durch immersive Märchenwelten: Familienworkshop Märchen, Tanz & Digitale Bildwelten",
-  "uk": "Казкова валіза – подорож захоплюючими казковими світами: сімейна майстерня казки, танці та цифрові зображення",
-  "ru": "Сказочный чемодан – путешествие по захватывающим сказочным мирам: семейные мастер-классы по сказкам, танцам и цифровым изображениям."
  },
  "3aa15bc6217a9bdc": {
   "en": "Picture book cinema in the Tempelhof library",
@@ -934,12 +844,6 @@
   "de": "Bezirkszentralbibliothek „Eva-Maria-Buch-Haus“",
   "uk": "Районна центральна бібліотека “Єва-Марія-Бух-Хаус” (Bezirkszentralbibliothek „Eva-Maria-Buch-Haus“)",
   "ru": "Центральная районная библиотека «Ева-Мария-Бух-Хаус» (Bezirkszentralbibliothek „Eva-Maria-Buch-Haus“)"
- },
- "d9de24abeb0adbc5": {
-  "en": "Digital reading time from the Steglitz-Zehlendorf City Library",
-  "de": "Digitale Vorlesezeit der Stadtbibliothek Steglitz-Zehlendorf",
-  "uk": "Цифровий час читання з міської бібліотеки Штегліц-Целендорф",
-  "ru": "Время цифрового чтения из городской библиотеки Штеглиц-Целендорфа"
  },
  "6ceea6ab4814d351": {
   "en": "The crawl meeting",
@@ -1372,5 +1276,47 @@
   "de": "Yallah-Lizenz",
   "uk": "Yallah-Ліцензія",
   "ru": "Yallah-Лицензия"
+ },
+ "4de70920093168a8": {
+  "en": "Wishing tree",
+  "de": "Wunschbaum",
+  "uk": "Дерево бажань",
+  "ru": "Дерево желаний"
+ },
+ "3f422a66652ffd83": {
+  "en": "Playgroup",
+  "de": "Krabbelgruppe",
+  "uk": "Ігрова група",
+  "ru": "Игровая группа"
+ },
+ "b398665cfe999d66": {
+  "en": "Karow district library, Achillesstraße 77, 13125 Berlin",
+  "de": "Stadtteilbibliothek Karow, Achillesstraße 77, 13125 Berlin",
+  "uk": "Карівська районна бібліотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin",
+  "ru": "Каровская районная библиотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin"
+ },
+ "deece4217286f747": {
+  "en": "Gamingnachmittag (Nintendo Switch)",
+  "de": "Gamingnachmittag (Nintendo Switch)",
+  "uk": "Gamingnachmittag (Nintendo Switch)",
+  "ru": "Gamingnachmittag (Nintendo Switch)"
+ },
+ "17bd923790ba2c34": {
+  "en": "District library book, Wiltbergstraße 19, 13125 Berlin",
+  "de": "Stadtteilbibliothek Buch, Wiltbergstraße 19, 13125 Berlin",
+  "uk": "Книга районної бібліотеки (Stadtteilbibliothek Buch), Wiltbergstraße 19, 13125 Berlin",
+  "ru": "Книга районной библиотеки (Stadtteilbibliothek Buch), Wiltbergstraße 19, 13125 Berlin"
+ },
+ "c1d19720e3f4a699": {
+  "en": "Creative with Britta in Lichtenrade",
+  "de": "Kreativ mit Britta in Lichtenrade",
+  "uk": "Творчість з Бріттою в Ліхтенраде",
+  "ru": "Креатив с Бриттой в Лихтенраде"
+ },
+ "ffc776b5f2a1dab3": {
+  "en": "Lichtenrade Library, Alte Mälzerei | Steinstr. 41, 12307 Berlin",
+  "de": "Bibliothek Lichtenrade, Alte Mälzerei | Steinstr. 41, 12307 Berlin",
+  "uk": "Бібліотека Ліхтенраде (Bibliothek Lichtenrade), Alte Mälzerei | Steinstr. 41, 12307 Berlin",
+  "ru": "Библиотека Лихтенраде (Bibliothek Lichtenrade), Alte Mälzerei | Steinstr. 41, 12307 Berlin"
  }
 }
