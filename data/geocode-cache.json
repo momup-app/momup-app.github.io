@@ -431,5 +431,13 @@
  "Brandenburgische Str. 51, 10707 Berlin": {
   "lat": 52.49395,
   "lng": 13.30923
+ },
+ "Weidenweg 62, 10247 Berlin": {
+  "lat": 52.51891,
+  "lng": 13.45564
+ },
+ "Hirschgartenstraße 14, 12555 Berlin": {
+  "lat": 52.45592,
+  "lng": 13.59705
  }
 }
