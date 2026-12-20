@@ -749,12 +749,6 @@
   "uk": "Бібліотека Вольфдітріха-Шнурре (Wolfdietrich-Schnurre-Bibliothek), Bizetstraße 41, 13088 Berlin",
   "ru": "Библиотека Вольфдитриха-Шнурре (Wolfdietrich-Schnurre-Bibliothek), Bizetstraße 41, 13088 Berlin"
  },
- "e2576cecd18b938c": {
-  "en": "Mark Twain District Central Library",
-  "de": "Bezirkszentralbibliothek \"Mark Twain\"",
-  "uk": "Центральна районна бібліотека імені Марка Твена (Bezirkszentralbibliothek \"Mark Twain\")",
-  "ru": "Центральная районная библиотека Марка Твена (Bezirkszentralbibliothek \"Mark Twain\")"
- },
  "b3ea79f165af4dd9": {
   "en": "Anton Saefkow Library, Anton-Saefkow-Platz 14, 10369 Berlin",
   "de": "Anton-Saefkow-Bibliothek, Anton-Saefkow-Platz 14, 10369 Berlin",
@@ -802,12 +796,6 @@
   "de": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
   "uk": "Бібліотека Анни Зегерс у Linden Center Hohenschönhausen (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin",
   "ru": "Библиотека Анны Зегерс в Линден-центре Хоэншёнхаузен (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin"
- },
- "ee824c7345d02ccd": {
-  "en": "Mark Twain Library / District Central Library, Marzahner Promenade 52-54, 12679 Berlin",
-  "de": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek, Marzahner Promenade 52-54, 12679 Berlin",
-  "uk": "Бібліотека Марка Твена / ЦБС району (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin",
-  "ru": "Библиотека Марка Твена / Центральная районная библиотека (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin"
  },
  "b1b92b5f57a5819c": {
   "en": "Hansabibliothek, Altonaer Straße 15, 10557 Berlin",
@@ -928,60 +916,6 @@
   "de": "Theater auf dem Bügelbrett - Die guten Freunde",
   "uk": "Театр на прасувальній дошці - Хороші друзі",
   "ru": "Театр на гладильной доске - Хорошие друзья"
- },
- "b2adf91a99a40c54": {
-  "en": "Craft workshop: Fragrant Christmas greetings",
-  "de": "Bastel-Workshop: Duftende Weihnachtsgrüße",
-  "uk": "Майстерня рукоділля: Ароматні різдвяні вітання",
-  "ru": "Мастер-класс: Ароматное новогоднее поздравление"
- },
- "933fe3e1af4cbd03": {
-  "en": "Workshop: Creative meets digital for children – making 3D models",
-  "de": "Workshop: Kreativ trifft digital für Kinder – 3D-Modelle basteln",
-  "uk": "Майстер-клас: Creative meets digital для дітей – створення 3D моделей",
-  "ru": "Мастер-класс: Креатив и цифровые технологии для детей – создание 3D-моделей"
- },
- "9e1a3dd9bf50091f": {
-  "en": "Reading with Safak Sengül",
-  "de": "Vorlesen mit Safak Sengül",
-  "uk": "Читання з Сафак Сенгюль",
-  "ru": "Чтение с Сафак Сенгюль"
- },
- "571b87934236107c": {
-  "en": "ScienceLab - experimental workshops for curious children during Advent in the Schöneberg Library",
-  "de": "ScienceLab - Experimentier-Workshops für neugierige Kinder im Advent in der Bibliothek Schöneberg",
-  "uk": "ScienceLab - експериментальні майстерні для допитливих дітей під час Адвенту в бібліотеці Шенеберга",
-  "ru": "ScienceLab - экспериментальные мастер-классы для любознательных детей во время Адвента в библиотеке Шёнеберга"
- },
- "41c4cee16a943333": {
-  "en": "Curtain up for great stories! | Kamishibai Reading Theater",
-  "de": "Vorhang auf für tolle Geschichten! | Kamishibai-Vorlesetheater",
-  "uk": "Підніміть завісу для чудових історій! | Театр читання «Камішибай».",
-  "ru": "Поднимите занавес для отличных историй! | Читающий театр Камисибай"
- },
- "01bd71bf87863cd5": {
-  "en": "Egon Erwin Kisch Library, Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin",
-  "de": "Egon-Erwin-Kisch-Bibliothek, Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin",
-  "uk": "Бібліотека Егона Ервіна Кіша (Egon-Erwin-Kisch-Bibliothek), Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin",
-  "ru": "Библиотека Эгона Эрвина Киша (Egon-Erwin-Kisch-Bibliothek), Ecke Rathausstr. Frankfurter Allee 149, 10365 Berlin"
- },
- "d96bb5befb1737f8": {
-  "en": "ScienceLab - experimental workshops for curious children during Advent in the Tempelhof Library",
-  "de": "ScienceLab - Experimentier-Workshops für neugierige Kinder im Advent in der Bibliothek Tempelhof",
-  "uk": "ScienceLab - експериментальні майстерні для допитливих дітей під час Адвенту в бібліотеці Tempelhof",
-  "ru": "ScienceLab – экспериментальные мастер-классы для любознательных детей во время Адвента в библиотеке Темпельхоф"
- },
- "d1fcea499e4ef6b0": {
-  "en": "Tinkering Saturdays for families in the Humboldt Library",
-  "de": "Tüftel-Samstage für Familien in der Humboldt-Bibliothek",
-  "uk": "Майстерні суботи для сімей у бібліотеці Гумбольдта",
-  "ru": "Мастерские субботы для всей семьи в библиотеке Гумбольдта"
- },
- "2716401d8d110a56": {
-  "en": "Open chess meeting",
-  "de": "Offener Schachtreff",
-  "uk": "Відкрита шахова зустріч",
-  "ru": "Открытая шахматная встреча"
  },
  "6ceea6ab4814d351": {
   "en": "The crawl meeting",
@@ -1198,5 +1132,41 @@
   "de": "Vorlesestunde von Lesewelt Berlin e.V. für Kinder in der Ingeborg-Drewitz-Bibliothek",
   "uk": "Урок читання від Lesewelt Berlin e.V. для дітей у бібліотеці Інґеборґ Древіц",
   "ru": "Урок чтения от Lesewelt Berlin e.V. для детей в библиотеке Ингеборги Древиц"
+ },
+ "142882a8dd8db33c": {
+  "en": "Reading to children in the Kurt Tucholsky Library",
+  "de": "Vorlesen für Kinder in der Kurt-Tucholsky-Bibliothek",
+  "uk": "Читання дітям у Бібліотеці Курта Тухольського",
+  "ru": "Чтение детям в Библиотеке Курта Тухольского"
+ },
+ "626f32059422d40e": {
+  "en": "Reading to children in the library at Luisenbad",
+  "de": "Vorlesen für Kinder in der Bibliothek am Luisenbad",
+  "uk": "Читання дітям у бібліотеці в Luisenbad",
+  "ru": "Чтение детям в библиотеке Луизенбада"
+ },
+ "eab33d9c47202504": {
+  "en": "Reading club for children",
+  "de": "Leseclub für Kinder",
+  "uk": "Читальний клуб для дітей",
+  "ru": "Читальный клуб для детей"
+ },
+ "a81d2ba543dbd46e": {
+  "en": "Yallah-License",
+  "de": "Yallah-Lizenz",
+  "uk": "Yallah-Ліцензія",
+  "ru": "Yallah-Лицензия"
+ },
+ "3f422a66652ffd83": {
+  "en": "Playgroup",
+  "de": "Krabbelgruppe",
+  "uk": "Ігрова група",
+  "ru": "Игровая группа"
+ },
+ "b398665cfe999d66": {
+  "en": "Karow district library, Achillesstraße 77, 13125 Berlin",
+  "de": "Stadtteilbibliothek Karow, Achillesstraße 77, 13125 Berlin",
+  "uk": "Каровська районна бібліотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin",
+  "ru": "Каровская районная библиотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin"
  }
 }
