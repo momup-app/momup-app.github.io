@@ -803,12 +803,6 @@
   "uk": "Ганзабібліотека, Altonaer Straße 15, 10557 Berlin",
   "ru": "Ганзабиблиотека, Altonaer Straße 15, 10557 Berlin"
  },
- "ebd5a2f776f23faa": {
-  "en": "Toni and the mysterious ringing bell",
-  "de": "Toni und das geheimnisvolle Klingeling",
-  "uk": "Тоні і таємничий дзвін",
-  "ru": "Тони и загадочный звон колокольчика"
- },
  "3aa15bc6217a9bdc": {
   "en": "Picture book cinema in the Tempelhof library",
   "de": "Bilderbuchkino in der Bibliothek Tempelhof",
@@ -820,12 +814,6 @@
   "de": "Bezirkszentralbibliothek „Eva-Maria-Buch-Haus“",
   "uk": "Районна центральна бібліотека «Єва-Марія-Бух-Хаус» (Bezirkszentralbibliothek „Eva-Maria-Buch-Haus“)",
   "ru": "Центральная районная библиотека «Ева-Мария-Бух-Хаус» (Bezirkszentralbibliothek „Eva-Maria-Buch-Haus“)"
- },
- "d9de24abeb0adbc5": {
-  "en": "Digital reading time from the Steglitz-Zehlendorf City Library",
-  "de": "Digitale Vorlesezeit der Stadtbibliothek Steglitz-Zehlendorf",
-  "uk": "Цифровий час читання з міської бібліотеки Штегліц-Целендорф",
-  "ru": "Время цифрового чтения из городской библиотеки Штеглиц-Целендорфа"
  },
  "4c3456df81eaee2b": {
   "en": "DigiQuest",
@@ -910,12 +898,6 @@
   "de": "Eberhard-Alexander-Burgh-Bibliothek, Rüdesheimer Str. 14, 14197 Berlin",
   "uk": "Бібліотека Еберхарда Олександра Берга (Eberhard-Alexander-Burgh-Bibliothek), Rüdesheimer Str. 14, 14197 Berlin",
   "ru": "Библиотека Эберхарда Александра Бурга (Eberhard-Alexander-Burgh-Bibliothek), Rüdesheimer Str. 14, 14197 Berlin"
- },
- "b5ce7883e2f45560": {
-  "en": "Theater on the Ironing Board - The Good Friends",
-  "de": "Theater auf dem Bügelbrett - Die guten Freunde",
-  "uk": "Театр на прасувальній дошці - Хороші друзі",
-  "ru": "Театр на гладильной доске - Хорошие друзья"
  },
  "6ceea6ab4814d351": {
   "en": "The crawl meeting",
@@ -1168,5 +1150,35 @@
   "de": "Stadtteilbibliothek Karow, Achillesstraße 77, 13125 Berlin",
   "uk": "Каровська районна бібліотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin",
   "ru": "Каровская районная библиотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin"
+ },
+ "cf3d860674ca592a": {
+  "en": "Sometimes Wednesday (Wednesday)",
+  "de": "Mal Mal Mit(twoch)",
+  "uk": "Іноді середа (середа)",
+  "ru": "Иногда среда (среда)"
+ },
+ "6472c236affc4c44": {
+  "en": "Lego afternoon",
+  "de": "Lego-Nachmittag",
+  "uk": "Лего полудень",
+  "ru": "Лего день"
+ },
+ "05a10cb9240e8bb9": {
+  "en": "Workshop: Sashiko and Boro",
+  "de": "Workshop: Sashiko und Boro",
+  "uk": "Майстер-клас: Сашико і Боро",
+  "ru": "Мастер-класс: Сашико и Боро"
+ },
+ "6d518ab9ee68aaa6": {
+  "en": "Open Go group",
+  "de": "Offene Go-Gruppe",
+  "uk": "Відкрийте групу Go",
+  "ru": "Открытая группа Го"
+ },
+ "06d88b59c06fbc1b": {
+  "en": "Pablo Neruda District Central Library, Frankfurter Allee 14A, 10247 Berlin",
+  "de": "Bezirkszentralbibliothek Pablo Neruda, Frankfurter Allee 14A, 10247 Berlin",
+  "uk": "Районна центральна бібліотека імені Пабло Неруди (Bezirkszentralbibliothek Pablo Neruda), Frankfurter Allee 14A, 10247 Berlin",
+  "ru": "Центральная библиотека района Пабло Неруда (Bezirkszentralbibliothek Pablo Neruda), Frankfurter Allee 14A, 10247 Berlin"
  }
 }
