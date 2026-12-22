@@ -246,62 +246,6 @@
   ]
  },
  {
-  "id": "berlin-259549",
-  "date": "2026-12-22",
-  "start": "11:00",
-  "end": "12:30",
-  "title": "Advents- & Weihnachtstouren im Zoo Berlin",
-  "organizer": "",
-  "category": "outdoors",
-  "format": "in-person",
-  "ages": null,
-  "price": {
-   "type": "unknown"
-  },
-  "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-  "district": "Mitte",
-  "lat": 52.50612,
-  "lng": 13.34034,
-  "source": {
-   "name": "berlin.de",
-   "url": "https://www.berlin.de/land/kalender/index.php?detail=259549"
-  },
-  "en": {
-   "title": "Advent & Christmas tours at Berlin Zoo",
-   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-   "district": "Not"
-  },
-  "de": {
-   "title": "Advents- & Weihnachtstouren im Zoo Berlin",
-   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-   "district": "Nicht"
-  },
-  "uk": {
-   "title": "Адвент і Різдвяні екскурсії в Берлінському зоопарку",
-   "address": "Берлінський зоопарк, Hardenbergplatz 8, 10787 Berlin",
-   "district": "ні"
-  },
-  "ru": {
-   "title": "Адвент- и рождественские туры в Берлинском зоопарке",
-   "address": "Зоопарк Берлина, Hardenbergplatz 8, 10787 Berlin",
-   "district": "Нет"
-  },
-  "autoTranslated": [
-   "en.title",
-   "en.address",
-   "en.district",
-   "de.title",
-   "de.address",
-   "de.district",
-   "uk.title",
-   "uk.address",
-   "uk.district",
-   "ru.title",
-   "ru.address",
-   "ru.district"
-  ]
- },
- {
   "id": "berlin-259561",
   "date": "2026-12-22",
   "start": "11:00",
@@ -361,6 +305,62 @@
    "uk.district",
    "ru.title",
    "ru.organizer",
+   "ru.address",
+   "ru.district"
+  ]
+ },
+ {
+  "id": "berlin-259549",
+  "date": "2026-12-22",
+  "start": "11:00",
+  "end": "12:30",
+  "title": "Advents- & Weihnachtstouren im Zoo Berlin",
+  "organizer": "",
+  "category": "outdoors",
+  "format": "in-person",
+  "ages": null,
+  "price": {
+   "type": "unknown"
+  },
+  "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
+  "district": "Mitte",
+  "lat": 52.50612,
+  "lng": 13.34034,
+  "source": {
+   "name": "berlin.de",
+   "url": "https://www.berlin.de/land/kalender/index.php?detail=259549"
+  },
+  "en": {
+   "title": "Advent & Christmas tours at Berlin Zoo",
+   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
+   "district": "Not"
+  },
+  "de": {
+   "title": "Advents- & Weihnachtstouren im Zoo Berlin",
+   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
+   "district": "Nicht"
+  },
+  "uk": {
+   "title": "Адвент і Різдвяні екскурсії в Берлінському зоопарку",
+   "address": "Берлінський зоопарк, Hardenbergplatz 8, 10787 Berlin",
+   "district": "ні"
+  },
+  "ru": {
+   "title": "Адвент- и рождественские туры в Берлинском зоопарке",
+   "address": "Зоопарк Берлина, Hardenbergplatz 8, 10787 Berlin",
+   "district": "Нет"
+  },
+  "autoTranslated": [
+   "en.title",
+   "en.address",
+   "en.district",
+   "de.title",
+   "de.address",
+   "de.district",
+   "uk.title",
+   "uk.address",
+   "uk.district",
+   "ru.title",
    "ru.address",
    "ru.district"
   ]
@@ -1625,65 +1625,6 @@
   ]
  },
  {
-  "id": "berlin-285673",
-  "date": "2026-12-22",
-  "start": "16:30",
-  "end": "17:00",
-  "title": "Bilderbuchgeschichten ab 3 Jahren",
-  "organizer": "",
-  "category": "language",
-  "format": "in-person",
-  "ages": [
-   3,
-   12
-  ],
-  "price": {
-   "type": "free"
-  },
-  "address": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
-  "district": "Lichtenberg",
-  "lat": 52.56498,
-  "lng": 13.50612,
-  "source": {
-   "name": "berlin.de",
-   "url": "https://www.berlin.de/land/kalender/index.php?detail=285673"
-  },
-  "en": {
-   "title": "Picture book stories for ages 3 and up",
-   "address": "Anna Seghers Library in the Linden Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
-   "district": "Lichtenberg"
-  },
-  "de": {
-   "title": "Bilderbuchgeschichten ab 3 Jahren",
-   "address": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
-   "district": "Lichtenberg"
-  },
-  "uk": {
-   "title": "Розповіді з картинок для дітей від 3 років",
-   "address": "Бібліотека Анни Зегерс у Linden Center Hohenschönhausen (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin",
-   "district": "Ліхтенберг"
-  },
-  "ru": {
-   "title": "Рассказы в книжках с картинками для детей от 3 лет и старше.",
-   "address": "Библиотека Анны Зегерс в Линден-центре Хоэншёнхаузен (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin",
-   "district": "Лихтенберг"
-  },
-  "autoTranslated": [
-   "en.title",
-   "en.address",
-   "en.district",
-   "de.title",
-   "de.address",
-   "de.district",
-   "uk.title",
-   "uk.address",
-   "uk.district",
-   "ru.title",
-   "ru.address",
-   "ru.district"
-  ]
- },
- {
   "id": "berlin-268717",
   "date": "2026-12-22",
   "start": "16:30",
@@ -1746,6 +1687,65 @@
    "uk.district",
    "ru.title",
    "ru.organizer",
+   "ru.address",
+   "ru.district"
+  ]
+ },
+ {
+  "id": "berlin-285673",
+  "date": "2026-12-22",
+  "start": "16:30",
+  "end": "17:00",
+  "title": "Bilderbuchgeschichten ab 3 Jahren",
+  "organizer": "",
+  "category": "language",
+  "format": "in-person",
+  "ages": [
+   3,
+   12
+  ],
+  "price": {
+   "type": "free"
+  },
+  "address": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
+  "district": "Lichtenberg",
+  "lat": 52.56498,
+  "lng": 13.50612,
+  "source": {
+   "name": "berlin.de",
+   "url": "https://www.berlin.de/land/kalender/index.php?detail=285673"
+  },
+  "en": {
+   "title": "Picture book stories for ages 3 and up",
+   "address": "Anna Seghers Library in the Linden Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
+   "district": "Lichtenberg"
+  },
+  "de": {
+   "title": "Bilderbuchgeschichten ab 3 Jahren",
+   "address": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen, Prerower Platz 2, 13051 Berlin",
+   "district": "Lichtenberg"
+  },
+  "uk": {
+   "title": "Розповіді з картинок для дітей від 3 років",
+   "address": "Бібліотека Анни Зегерс у Linden Center Hohenschönhausen (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin",
+   "district": "Ліхтенберг"
+  },
+  "ru": {
+   "title": "Рассказы в книжках с картинками для детей от 3 лет и старше.",
+   "address": "Библиотека Анны Зегерс в Линден-центре Хоэншёнхаузен (Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen), Prerower Platz 2, 13051 Berlin",
+   "district": "Лихтенберг"
+  },
+  "autoTranslated": [
+   "en.title",
+   "en.address",
+   "en.district",
+   "de.title",
+   "de.address",
+   "de.district",
+   "uk.title",
+   "uk.address",
+   "uk.district",
+   "ru.title",
    "ru.address",
    "ru.district"
   ]
@@ -3720,6 +3720,73 @@
    "uk.address",
    "uk.district",
    "ru.title",
+   "ru.address",
+   "ru.district"
+  ]
+ },
+ {
+  "id": "berlin-299111",
+  "date": "2026-12-28",
+  "start": "16:30",
+  "end": "",
+  "title": "Vorlesen in der Bibliothek",
+  "organizer": "Stadtbibliothek Friedrichshain-Kreuzberg",
+  "category": "language",
+  "format": "in-person",
+  "ages": [
+   3,
+   12
+  ],
+  "price": {
+   "type": "unknown"
+  },
+  "address": "Mittelpunktbibliothek Wilhelm Liebknecht / Namık Kemal, Adalbertstraße 2, 10999 Berlin",
+  "district": "Friedrichshain-Kreuzberg",
+  "lat": 52.49983,
+  "lng": 13.4185,
+  "source": {
+   "name": "berlin.de",
+   "url": "https://www.berlin.de/land/kalender/index.php?detail=299111"
+  },
+  "en": {
+   "title": "Reading aloud in the library",
+   "organizer": "Friedrichshain-Kreuzberg City Library",
+   "address": "Center Library Wilhelm Liebknecht / Namık Kemal, Adalbertstraße 2, 10999 Berlin",
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  "de": {
+   "title": "Vorlesen in der Bibliothek",
+   "organizer": "Stadtbibliothek Friedrichshain-Kreuzberg",
+   "address": "Mittelpunktbibliothek Wilhelm Liebknecht / Namık Kemal, Adalbertstraße 2, 10999 Berlin",
+   "district": "Friedrichshain-Kreuzberg"
+  },
+  "uk": {
+   "title": "Читання вголос у бібліотеці",
+   "organizer": "Міська бібліотека Фрідріхсхайн-Кройцберг (Stadtbibliothek Friedrichshain-Kreuzberg)",
+   "address": "Бібліотека центру Вільгельма Лібкнехта / Намік Кемаль (Mittelpunktbibliothek Wilhelm Liebknecht / Namık Kemal), Adalbertstraße 2, 10999 Berlin",
+   "district": "Фрідріхсхайн-Кройцберг"
+  },
+  "ru": {
+   "title": "Чтение вслух в библиотеке",
+   "organizer": "Городская библиотека Фридрихсхайн-Кройцберг (Stadtbibliothek Friedrichshain-Kreuzberg)",
+   "address": "Центральная библиотека Вильгельма Либкнехта / Намик Кемаль (Mittelpunktbibliothek Wilhelm Liebknecht / Namık Kemal), Adalbertstraße 2, 10999 Berlin",
+   "district": "Фридрихсхайн-Кройцберг"
+  },
+  "autoTranslated": [
+   "en.title",
+   "en.organizer",
+   "en.address",
+   "en.district",
+   "de.title",
+   "de.organizer",
+   "de.address",
+   "de.district",
+   "uk.title",
+   "uk.organizer",
+   "uk.address",
+   "uk.district",
+   "ru.title",
+   "ru.organizer",
    "ru.address",
    "ru.district"
   ]
