@@ -533,12 +533,6 @@
   "uk": "Райнікендорф",
   "ru": "Райникендорф"
  },
- "17364faac860adac": {
-  "en": "Steglitz-Zehlendorf",
-  "de": "Steglitz-Zehlendorf",
-  "uk": "Штегліц-Целендорф",
-  "ru": "Штеглиц-Целендорф"
- },
  "cc3f27fd14ce1f78": {
   "en": "Stadtbibliothek Charlottenburg-Wilmersdorf",
   "de": "Stadtbibliothek Charlottenburg-Wilmersdorf",
@@ -557,47 +551,17 @@
   "uk": "Кіно з картинками",
   "ru": "Кино с картинками"
  },
- "571c8b322b2e7a50": {
-  "en": "Bettina von Arnim Library, Office for Further Education and Culture",
-  "de": "Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur",
-  "uk": "Бібліотека Беттіни фон Арнім, Управління додаткової освіти та культури (Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur)",
-  "ru": "Библиотека Беттины фон Арним, Управление дальнейшего образования и культуры (Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur)"
- },
- "60883a04961de256": {
-  "en": "Bettina von Arnim Library, Schönhauser Allee 75, 10439 Berlin",
-  "de": "Bettina-von-Arnim-Bibliothek, Schönhauser Allee 75, 10439 Berlin",
-  "uk": "Бібліотека Беттіни фон Арнім (Bettina-von-Arnim-Bibliothek), Schönhauser Allee 75, 10439 Berlin",
-  "ru": "Библиотека Беттины фон Арним (Bettina-von-Arnim-Bibliothek), Schönhauser Allee 75, 10439 Berlin"
- },
  "66d3f6acbc6c2ff4": {
   "en": "Heinrich Schulz Library, Otto-Suhr-Allee 98, 10585 Berlin",
   "de": "Heinrich-Schulz- Bibliothek, Otto-Suhr-Allee 98, 10585 Berlin",
   "uk": "Бібліотека імені Генріха Шульца (Heinrich-Schulz- Bibliothek), Otto-Suhr-Allee 98, 10585 Berlin",
   "ru": "Библиотека Генриха Шульца (Heinrich-Schulz- Bibliothek), Otto-Suhr-Allee 98, 10585 Berlin"
  },
- "3683996f9578d8f1": {
-  "en": "Philipp Schaeffer Library, Brunnenstr. 181, 10119 Berlin",
-  "de": "Philipp-Schaeffer-Bibliothek, Brunnenstr. 181, 10119 Berlin",
-  "uk": "Бібліотека Філіпа Шеффера (Philipp-Schaeffer-Bibliothek), Brunnenstr. 181, 10119 Berlin",
-  "ru": "Библиотека Филиппа Шеффера (Philipp-Schaeffer-Bibliothek), Brunnenstr. 181, 10119 Berlin"
- },
  "3189fcb7cf77b5dc": {
   "en": "Schöneberg Library “Theodor Heuss Library”, Hauptstraße 40, 10827 Berlin",
   "de": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\", Hauptstraße 40, 10827 Berlin",
   "uk": "Бібліотека Шенеберга «Бібліотека Теодора Гайсса» (Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"), Hauptstraße 40, 10827 Berlin",
   "ru": "Библиотека Шенеберга «Библиотека Теодора Хойсса» (Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"), Hauptstraße 40, 10827 Berlin"
- },
- "af310e1e2cd43d04": {
-  "en": "Steglitz-Zehlendorf City Library",
-  "de": "Stadtbibliothek Steglitz-Zehlendorf",
-  "uk": "Міська бібліотека Штегліц-Целендорф (Stadtbibliothek Steglitz-Zehlendorf)",
-  "ru": "Городская библиотека Штеглиц-Целендорфа (Stadtbibliothek Steglitz-Zehlendorf)"
- },
- "6d0c434703d8b25e": {
-  "en": "Ingeborg Drewitz Library, Grunewaldstr. 3, 12165 Berlin",
-  "de": "Ingeborg-Drewitz-Bibliothek, Grunewaldstr. 3, 12165 Berlin",
-  "uk": "Ingeborg-Drewitz-Bibliothek, Grunewaldstr. 3, 12165 Berlin",
-  "ru": "Библиотека Ингеборги Древиц (Ingeborg-Drewitz-Bibliothek), Grunewaldstr. 3, 12165 Berlin"
  },
  "17b0c6fbc57f2934": {
   "en": "Exhibition “Mobile Children” in the Schöneberg Library",
@@ -610,18 +574,6 @@
   "de": "Bruno-Lösche-Bibliothek, Perleberger Str. 33, 10559 Berlin",
   "uk": "Бібліотека Бруно Леше (Bruno-Lösche-Bibliothek), Perleberger Str. 33, 10559 Berlin",
   "ru": "Библиотека Бруно Лёше (Bruno-Lösche-Bibliothek), Perleberger Str. 33, 10559 Berlin"
- },
- "6aa624a4b952e3e7": {
-  "en": "Homework help for grades 1-10 Class (“Learn with me!”)",
-  "de": "Hausaufgabenhilfe für die 1.-10. Klasse („Lern mit mir!“)",
-  "uk": "Допомога з домашнім завданням для 1-10 класів («Вчись зі мною!»)",
-  "ru": "Помощь с домашним заданием для 1-10 классов («Учись со мной!»)"
- },
- "2fd88fcd4b67e6b3": {
-  "en": "Homework help for grades 1-6 Class",
-  "de": "Hausaufgabenhilfe für die 1.-6. Klasse",
-  "uk": "Допомога до домашнього завдання для 1-6 кл",
-  "ru": "Помощь в выполнении домашних заданий для 1-6 классов."
  },
  "6b97acbc5000d455": {
   "en": "Friedrichshain-Kreuzberg City Library",
@@ -863,36 +815,6 @@
   "uk": "Відкрита група спицями та гачком",
   "ru": "Открытая группа вязания спицами и крючком."
  },
- "fc14d7eda8788fe7": {
-  "en": "Crochet together",
-  "de": "Gemeinsam Häkeln",
-  "uk": "Гачком разом",
-  "ru": "Вяжем крючком вместе"
- },
- "20f1dd7ce001a6fd": {
-  "en": "Tiergarten-South Library, Lützowstr. 27, 10785 Berlin",
-  "de": "Bibliothek Tiergarten-Süd, Lützowstr. 27, 10785 Berlin",
-  "uk": "Бібліотека Тіргартен-Південний (Bibliothek Tiergarten-Süd), Lützowstr. 27, 10785 Berlin",
-  "ru": "Библиотека Тиргартен-Юг (Bibliothek Tiergarten-Süd), Lützowstr. 27, 10785 Berlin"
- },
- "318fcd6452688326": {
-  "en": "Story box",
-  "de": "Geschichten-Kiste",
-  "uk": "Скринька історії",
-  "ru": "Коробка историй"
- },
- "103e8ed73de4bba9": {
-  "en": "Homework help for grades 3-6 Class",
-  "de": "Hausaufgabenhilfe für die 3.-6. Klasse",
-  "uk": "Допомога до домашнього завдання для 3-6 кл",
-  "ru": "Помощь в выполнении домашних заданий для 3-6 классов."
- },
- "e19893c932049dd8": {
-  "en": "Christmas Kamishibai",
-  "de": "Weihnachtliches Kamishibai",
-  "uk": "Різдвяний камішибай",
-  "ru": "Рождественский Камисибай"
- },
  "c2b895721f46db35": {
   "en": "Janusz-Korczak-Bibliothek, Berliner Straße 120/121, 13187 Berlin",
   "de": "Janusz-Korczak-Bibliothek, Berliner Straße 120/121, 13187 Berlin",
@@ -904,12 +826,6 @@
   "de": "Papa und Kind Spielnachmittag",
   "uk": "Тато і дитина грають вдень",
   "ru": "Папа и ребенок играют днем"
- },
- "32ff943168c81c3b": {
-  "en": "Creative craft meeting with Carla Bertone",
-  "de": "Kreativer Basteltreff mit Carla Bertone",
-  "uk": "Творча реміснича зустріч з Карлою Бертоне",
-  "ru": "Творческая встреча с Карлой Бертоне"
  },
  "8f0a62736d938b94": {
   "en": "Reading to children in the Hansa Library",
@@ -929,29 +845,11 @@
   "uk": "Ігри за допомогою Switch 2",
   "ru": "Игры с Switch 2"
  },
- "d05daa91341f639e": {
-  "en": "Parent consultation hours: cell phone, social media etc. - in the Ingeborg Drewitz Library",
-  "de": "Elternsprechstunde: Handy, Social Media und Co - in der Ingeborg-Drewitz-Bibliothek",
-  "uk": "Години консультацій для батьків: мобільний телефон, соціальні мережі тощо - у бібліотеці Інґеборг Древіц",
-  "ru": "Часы консультаций для родителей: мобильный телефон, социальные сети и т. д. – в библиотеке Ингеборг Древиц."
- },
- "861a789d1ccd3ae6": {
-  "en": "Reading lessons with Lesewelt Berlin e.V. in the Schiller Library",
-  "de": "Vorlesestunden mit Lesewelt Berlin e.V. in der Schiller-Bibliothek",
-  "uk": "Уроки читання з Lesewelt Berlin e.V. в бібліотеці Шиллера",
-  "ru": "Уроки чтения с Lesewelt Berlin e.V. в библиотеке Шиллера"
- },
  "aaaa266e288fa236": {
   "en": "Picture book stories for ages 3 and up",
   "de": "Bilderbuchgeschichten ab 3 Jahren",
   "uk": "Розповіді з картинок для дітей від 3 років",
   "ru": "Рассказы в книжках с картинками для детей от 3 лет и старше."
- },
- "150ce624c56e49c8": {
-  "en": "Reading lesson from Lesewelt Berlin e.V. for children in the Ingeborg Drewitz Library",
-  "de": "Vorlesestunde von Lesewelt Berlin e.V. für Kinder in der Ingeborg-Drewitz-Bibliothek",
-  "uk": "Урок читання від Lesewelt Berlin e.V. для дітей у бібліотеці Інґеборґ Древіц",
-  "ru": "Урок чтения от Lesewelt Berlin e.V. для детей в библиотеке Ингеборги Древиц"
  },
  "142882a8dd8db33c": {
   "en": "Reading to children in the Kurt Tucholsky Library",
@@ -1114,5 +1012,17 @@
   "de": "Dietrich-Bonhoeffer-Bibliothek, Brandenburgische Str. 2, 10713 Berlin",
   "uk": "Бібліотека Дітріха Бонхеффера (Dietrich-Bonhoeffer-Bibliothek), Brandenburgische Str. 2, 10713 Berlin",
   "ru": "Библиотека Дитриха Бонхеффера (Dietrich-Bonhoeffer-Bibliothek), Brandenburgische Str. 2, 10713 Berlin"
+ },
+ "1e347d4c05bbf183": {
+  "en": "After School Gaming",
+  "de": "Spielen nach der Schule",
+  "uk": "Ігри після школи",
+  "ru": "После школы игры"
+ },
+ "6f9c75e3d8ac8bdc": {
+  "en": "Reading aloud with the Kamishibai",
+  "de": "Vorlesen mit dem Kamishibai",
+  "uk": "Читання вголос з камішибаєм",
+  "ru": "Чтение вслух с Камишибаем"
  }
 }
