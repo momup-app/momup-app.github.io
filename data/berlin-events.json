@@ -369,62 +369,6 @@
   ]
  },
  {
-  "id": "berlin-259549",
-  "date": "2026-12-23",
-  "start": "11:00",
-  "end": "12:30",
-  "title": "Advents- & Weihnachtstouren im Zoo Berlin",
-  "organizer": "",
-  "category": "outdoors",
-  "format": "in-person",
-  "ages": null,
-  "price": {
-   "type": "unknown"
-  },
-  "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-  "district": "Mitte",
-  "lat": 52.50612,
-  "lng": 13.34034,
-  "source": {
-   "name": "berlin.de",
-   "url": "https://www.berlin.de/land/kalender/index.php?detail=259549"
-  },
-  "en": {
-   "title": "Advent & Christmas tours at Berlin Zoo",
-   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-   "district": "Not"
-  },
-  "de": {
-   "title": "Advents- & Weihnachtstouren im Zoo Berlin",
-   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-   "district": "Nicht"
-  },
-  "uk": {
-   "title": "Адвент і Різдвяні екскурсії в Берлінському зоопарку",
-   "address": "Берлінський зоопарк, Hardenbergplatz 8, 10787 Berlin",
-   "district": "ні"
-  },
-  "ru": {
-   "title": "Адвент- и рождественские туры в Берлинском зоопарке",
-   "address": "Зоопарк Берлина, Hardenbergplatz 8, 10787 Berlin",
-   "district": "Нет"
-  },
-  "autoTranslated": [
-   "en.title",
-   "en.address",
-   "en.district",
-   "de.title",
-   "de.address",
-   "de.district",
-   "uk.title",
-   "uk.address",
-   "uk.district",
-   "ru.title",
-   "ru.address",
-   "ru.district"
-  ]
- },
- {
   "id": "berlin-259561",
   "date": "2026-12-23",
   "start": "11:00",
@@ -484,6 +428,62 @@
    "uk.district",
    "ru.title",
    "ru.organizer",
+   "ru.address",
+   "ru.district"
+  ]
+ },
+ {
+  "id": "berlin-259549",
+  "date": "2026-12-23",
+  "start": "11:00",
+  "end": "12:30",
+  "title": "Advents- & Weihnachtstouren im Zoo Berlin",
+  "organizer": "",
+  "category": "outdoors",
+  "format": "in-person",
+  "ages": null,
+  "price": {
+   "type": "unknown"
+  },
+  "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
+  "district": "Mitte",
+  "lat": 52.50612,
+  "lng": 13.34034,
+  "source": {
+   "name": "berlin.de",
+   "url": "https://www.berlin.de/land/kalender/index.php?detail=259549"
+  },
+  "en": {
+   "title": "Advent & Christmas tours at Berlin Zoo",
+   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
+   "district": "Not"
+  },
+  "de": {
+   "title": "Advents- & Weihnachtstouren im Zoo Berlin",
+   "address": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
+   "district": "Nicht"
+  },
+  "uk": {
+   "title": "Адвент і Різдвяні екскурсії в Берлінському зоопарку",
+   "address": "Берлінський зоопарк, Hardenbergplatz 8, 10787 Berlin",
+   "district": "ні"
+  },
+  "ru": {
+   "title": "Адвент- и рождественские туры в Берлинском зоопарке",
+   "address": "Зоопарк Берлина, Hardenbergplatz 8, 10787 Berlin",
+   "district": "Нет"
+  },
+  "autoTranslated": [
+   "en.title",
+   "en.address",
+   "en.district",
+   "de.title",
+   "de.address",
+   "de.district",
+   "uk.title",
+   "uk.address",
+   "uk.district",
+   "ru.title",
    "ru.address",
    "ru.district"
   ]
@@ -1912,65 +1912,6 @@
   ]
  },
  {
-  "id": "berlin-145957",
-  "date": "2026-12-28",
-  "start": "16:30",
-  "end": "17:30",
-  "title": "Vorlesestunde in der Bibliothek im Märkischen Viertel",
-  "organizer": "",
-  "category": "language",
-  "format": "in-person",
-  "ages": [
-   4,
-   8
-  ],
-  "price": {
-   "type": "unknown"
-  },
-  "address": "Bibliothek im Märkischen Viertel, Wilhelmsruher Damm 142 c, 13439 Berlin",
-  "district": "Reinickendorf",
-  "lat": 52.59767,
-  "lng": 13.35232,
-  "source": {
-   "name": "berlin.de",
-   "url": "https://www.berlin.de/land/kalender/index.php?detail=145957"
-  },
-  "en": {
-   "title": "Reading hour in the library in the Märkischesviertel",
-   "address": "Library in the Märkischesviertel, Wilhelmsruher Damm 142 c, 13439 Berlin",
-   "district": "Reinickendorf"
-  },
-  "de": {
-   "title": "Vorlesestunde in der Bibliothek im Märkischen Viertel",
-   "address": "Bibliothek im Märkischen Viertel, Wilhelmsruher Damm 142 c, 13439 Berlin",
-   "district": "Reinickendorf"
-  },
-  "uk": {
-   "title": "Година читання в бібліотеці в Märkischesviertel",
-   "address": "Бібліотека в Меркішесфіртель (Bibliothek im Märkischen Viertel), Wilhelmsruher Damm 142 c, 13439 Berlin",
-   "district": "Райнікендорф"
-  },
-  "ru": {
-   "title": "Час чтения в библиотеке в Меркишесфиртеле",
-   "address": "Библиотека в Меркишесфиртеле (Bibliothek im Märkischen Viertel), Wilhelmsruher Damm 142 c, 13439 Berlin",
-   "district": "Райникендорф"
-  },
-  "autoTranslated": [
-   "en.title",
-   "en.address",
-   "en.district",
-   "de.title",
-   "de.address",
-   "de.district",
-   "uk.title",
-   "uk.address",
-   "uk.district",
-   "ru.title",
-   "ru.address",
-   "ru.district"
-  ]
- },
- {
   "id": "berlin-267751",
   "date": "2026-12-28",
   "start": "16:30",
@@ -2012,6 +1953,65 @@
   "ru": {
    "title": "Час чтения в библиотеке Шеферзее",
    "address": "Библиотека в Шеферзее (Bibliothek am Schäfersee), Markstr. 36, 13409 Berlin",
+   "district": "Райникендорф"
+  },
+  "autoTranslated": [
+   "en.title",
+   "en.address",
+   "en.district",
+   "de.title",
+   "de.address",
+   "de.district",
+   "uk.title",
+   "uk.address",
+   "uk.district",
+   "ru.title",
+   "ru.address",
+   "ru.district"
+  ]
+ },
+ {
+  "id": "berlin-145957",
+  "date": "2026-12-28",
+  "start": "16:30",
+  "end": "17:30",
+  "title": "Vorlesestunde in der Bibliothek im Märkischen Viertel",
+  "organizer": "",
+  "category": "language",
+  "format": "in-person",
+  "ages": [
+   4,
+   8
+  ],
+  "price": {
+   "type": "unknown"
+  },
+  "address": "Bibliothek im Märkischen Viertel, Wilhelmsruher Damm 142 c, 13439 Berlin",
+  "district": "Reinickendorf",
+  "lat": 52.59767,
+  "lng": 13.35232,
+  "source": {
+   "name": "berlin.de",
+   "url": "https://www.berlin.de/land/kalender/index.php?detail=145957"
+  },
+  "en": {
+   "title": "Reading hour in the library in the Märkischesviertel",
+   "address": "Library in the Märkischesviertel, Wilhelmsruher Damm 142 c, 13439 Berlin",
+   "district": "Reinickendorf"
+  },
+  "de": {
+   "title": "Vorlesestunde in der Bibliothek im Märkischen Viertel",
+   "address": "Bibliothek im Märkischen Viertel, Wilhelmsruher Damm 142 c, 13439 Berlin",
+   "district": "Reinickendorf"
+  },
+  "uk": {
+   "title": "Година читання в бібліотеці в Märkischesviertel",
+   "address": "Бібліотека в Меркішесфіртель (Bibliothek im Märkischen Viertel), Wilhelmsruher Damm 142 c, 13439 Berlin",
+   "district": "Райнікендорф"
+  },
+  "ru": {
+   "title": "Час чтения в библиотеке в Меркишесфиртеле",
+   "address": "Библиотека в Меркишесфиртеле (Bibliothek im Märkischen Viertel), Wilhelmsruher Damm 142 c, 13439 Berlin",
    "district": "Райникендорф"
   },
   "autoTranslated": [
