@@ -593,12 +593,6 @@
   "uk": "Грайте разом: Ігрова кімната в бібліотеці в Luisenbad",
   "ru": "Играйте вместе: игровой зал в библиотеке Луизенбада"
  },
- "b6099c8bb423b5c9": {
-  "en": "Schiller Advent calendar",
-  "de": "Schiller Adventskalender",
-  "uk": "Адвент-календар Шиллера",
-  "ru": "Адвент-календарь Шиллера"
- },
  "7ff3c46bd006cc41": {
   "en": "Kurt Tucholsky Library, Rostocker Str. 32b, 10553 Berlin",
   "de": "Kurt-Tucholsky-Bibliothek, Rostocker Str. 32b, 10553 Berlin",
@@ -815,12 +809,6 @@
   "uk": "Відкрита група спицями та гачком",
   "ru": "Открытая группа вязания спицами и крючком."
  },
- "c2b895721f46db35": {
-  "en": "Janusz-Korczak-Bibliothek, Berliner Straße 120/121, 13187 Berlin",
-  "de": "Janusz-Korczak-Bibliothek, Berliner Straße 120/121, 13187 Berlin",
-  "uk": "Бібліотека Януша Корчака, Berliner Straße 120/121, 13187 Berlin",
-  "ru": "Януш-Корчак-Библиотека, Berliner Straße 120/121, 13187 Berlin"
- },
  "5c88bc3fa9a33e61": {
   "en": "Dad and child play afternoon",
   "de": "Papa und Kind Spielnachmittag",
@@ -875,29 +863,11 @@
   "uk": "Yallah-Ліцензія",
   "ru": "Yallah-Лицензия"
  },
- "3f422a66652ffd83": {
-  "en": "Playgroup",
-  "de": "Krabbelgruppe",
-  "uk": "Ігрова група",
-  "ru": "Игровая группа"
- },
- "b398665cfe999d66": {
-  "en": "Karow district library, Achillesstraße 77, 13125 Berlin",
-  "de": "Stadtteilbibliothek Karow, Achillesstraße 77, 13125 Berlin",
-  "uk": "Каровська районна бібліотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin",
-  "ru": "Каровская районная библиотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin"
- },
  "cf3d860674ca592a": {
   "en": "Sometimes Wednesday (Wednesday)",
   "de": "Mal Mal Mit(twoch)",
   "uk": "Іноді середа (середа)",
   "ru": "Иногда среда (среда)"
- },
- "6472c236affc4c44": {
-  "en": "Lego afternoon",
-  "de": "Lego-Nachmittag",
-  "uk": "Лего полудень",
-  "ru": "Лего день"
  },
  "05a10cb9240e8bb9": {
   "en": "Workshop: Sashiko and Boro",
@@ -1024,5 +994,89 @@
   "de": "Vorlesen mit dem Kamishibai",
   "uk": "Читання вголос з камішибаєм",
   "ru": "Чтение вслух с Камишибаем"
+ },
+ "2716401d8d110a56": {
+  "en": "Open chess meeting",
+  "de": "Offener Schachtreff",
+  "uk": "Відкрита шахова зустріч",
+  "ru": "Открытая шахматная встреча"
+ },
+ "25da7adf2db17454": {
+  "en": "“Citadel & Family Sunday” – free of charge",
+  "de": "\"Zitadellen- & FamilienSonntag\" - kostenfrei",
+  "uk": "«Citadel & Family Sunday» – безкоштовно",
+  "ru": "«Цитадель и семейное воскресенье» – бесплатно"
+ },
+ "24dec11c50a7beeb": {
+  "en": "Department of Culture",
+  "de": "Fachbereich Kultur",
+  "uk": "Управління культури (Fachbereich Kultur)",
+  "ru": "Департамент культуры (Fachbereich Kultur)"
+ },
+ "63e7babf686374d3": {
+  "en": "Spandau Citadel, Am Juliusturm 64, 13599 Berlin",
+  "de": "Zitadelle Spandau, Am Juliusturm 64, 13599 Berlin",
+  "uk": "Цитадель Шпандау (Zitadelle Spandau), Am Juliusturm 64, 13599 Berlin",
+  "ru": "Цитадель Шпандау (Zitadelle Spandau), Am Juliusturm 64, 13599 Berlin"
+ },
+ "7f63ad4d3ac9d0e3": {
+  "en": "Spandau",
+  "de": "Spandau",
+  "uk": "Шпандау",
+  "ru": "Шпандау"
+ },
+ "a14e55566636302e": {
+  "en": "Museum Sunday: Mr. Abel invents the egg cutter",
+  "de": "Museumssonntag: Herr Abel erfindet den Eierschneider",
+  "uk": "Музейна неділя: пан Абель винаходить яйцерізку",
+  "ru": "Воскресенье в музее: мистер Абель изобретает нож для яиц"
+ },
+ "9c8adb341c3bd825": {
+  "en": "Department of Museum and History",
+  "de": "Fachbereich Museum und Geschichte",
+  "uk": "Відділ музею та історії (Fachbereich Museum und Geschichte)",
+  "ru": "Департамент музея и истории (Fachbereich Museum und Geschichte)"
+ },
+ "b9e516abeea2c439": {
+  "en": "Lichtenberg Museum in the town hall, Türrschmidtstr. 24, 10317 Berlin",
+  "de": "Museum Lichtenberg im Stadthaus, Türrschmidtstr. 24, 10317 Berlin",
+  "uk": "Музей Ліхтенберга в ратуші (Museum Lichtenberg im Stadthaus), Türrschmidtstr. 24, 10317 Berlin",
+  "ru": "Музей Лихтенберга в ратуше (Museum Lichtenberg im Stadthaus), Türrschmidtstr. 24, 10317 Berlin"
+ },
+ "8331ceae9e8d984c": {
+  "en": "“Book mice” crawling group",
+  "de": "Krabbelgruppe „Büchermäuse“",
+  "uk": "Група повзання «Книжкові миші».",
+  "ru": "Ползущая группа «Книжные мыши»"
+ },
+ "71da4d0b50d2efff": {
+  "en": "Ingeborg Bachmann Library (West District Library), Nehringstr. 10, 14059 Berlin",
+  "de": "Ingeborg-Bachmann-Bibliothek (Stadtteilbibliothek West), Nehringstr. 10, 14059 Berlin",
+  "uk": "Бібліотека Інгеборг Бахманн (Бібліотека Західного округу) (Ingeborg-Bachmann-Bibliothek (Stadtteilbibliothek West)), Nehringstr. 10, 14059 Berlin",
+  "ru": "Библиотека Ингеборги Бахманн (Библиотека Западного округа) (Ingeborg-Bachmann-Bibliothek (Stadtteilbibliothek West)), Nehringstr. 10, 14059 Berlin"
+ },
+ "a2ceae1efc305a02": {
+  "en": "GameLab | From the game idea to your own video game",
+  "de": "GameLab | Von der Spielidee zum eigenen Videospiel",
+  "uk": "GameLab | Від ідеї гри до вашої власної відеоігри",
+  "ru": "ГеймЛаб | От идеи игры до вашей собственной видеоигры"
+ },
+ "8aa5a2632851ca16": {
+  "en": "English story time | English Story Time",
+  "de": "Englische Vorlesestunde | English Story Time",
+  "uk": "Час англійської історії | Час англійської історії",
+  "ru": "Время английских историй | Время английских историй"
+ },
+ "4dab60791c8de5a2": {
+  "en": "Bilingual reading aloud",
+  "de": "Zweisprachiges Vorlesen",
+  "uk": "Двомовне читання вголос",
+  "ru": "Двуязычное чтение вслух"
+ },
+ "5b66cd69bd04ddff": {
+  "en": "Monday game round",
+  "de": "Montags-Spielrunde",
+  "uk": "Ігровий раунд понеділка",
+  "ru": "Понедельник, игровой раунд"
  }
 }
