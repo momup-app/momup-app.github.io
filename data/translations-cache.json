@@ -1078,5 +1078,53 @@
   "de": "Montags-Spielrunde",
   "uk": "Ігровий раунд понеділка",
   "ru": "Понедельник, игровой раунд"
+ },
+ "6aa624a4b952e3e7": {
+  "en": "Homework help for grades 1-10 Class (“Learn with me!”)",
+  "de": "Hausaufgabenhilfe für die 1.-10. Klasse („Lern mit mir!“)",
+  "uk": "Допомога з домашнім завданням для 1-10 класів («Вчись зі мною!»)",
+  "ru": "Помощь с домашним заданием для 1-10 классов («Учись со мной!»)"
+ },
+ "3ddf5d40dbec1cee": {
+  "en": "Picture book cinema in the afternoon in the Ingeborg Drewitz Library",
+  "de": "Bilderbuchkino am Nachmittag in der Ingeborg-Drewitz-Bibliothek",
+  "uk": "Кінотеатр з картинками в другій половині дня в бібліотеці Інґеборґ Древіц",
+  "ru": "Кинотеатр с картинками днем ​​в библиотеке Ингеборги Древиц"
+ },
+ "af310e1e2cd43d04": {
+  "en": "Steglitz-Zehlendorf City Library",
+  "de": "Stadtbibliothek Steglitz-Zehlendorf",
+  "uk": "Міська бібліотека Штегліц-Целендорф (Stadtbibliothek Steglitz-Zehlendorf)",
+  "ru": "Городская библиотека Штеглиц-Целендорфа (Stadtbibliothek Steglitz-Zehlendorf)"
+ },
+ "6d0c434703d8b25e": {
+  "en": "Ingeborg Drewitz Library, Grunewaldstr. 3, 12165 Berlin",
+  "de": "Ingeborg-Drewitz-Bibliothek, Grunewaldstr. 3, 12165 Berlin",
+  "uk": "Бібліотека Інгеборг Древіц (Ingeborg-Drewitz-Bibliothek), Grunewaldstr. 3, 12165 Berlin",
+  "ru": "Библиотека Ингеборги Древиц (Ingeborg-Drewitz-Bibliothek), Grunewaldstr. 3, 12165 Berlin"
+ },
+ "17364faac860adac": {
+  "en": "Steglitz-Zehlendorf",
+  "de": "Steglitz-Zehlendorf",
+  "uk": "Штегліц-Целендорф",
+  "ru": "Штеглиц-Целендорф"
+ },
+ "cdbc9a28a860ccda": {
+  "en": "Reading Monday at Weinerts",
+  "de": "Lesemontag bei Weinerts",
+  "uk": "Читання понеділка у Вайнерта",
+  "ru": "Чтение понедельника в Weinerts"
+ },
+ "755b621b42c58cf8": {
+  "en": "“Erich Weinert” district library",
+  "de": "Stadtteilbibliothek \"Erich Weinert\"",
+  "uk": "Районна бібліотека “Еріх Вайнерт”. (Stadtteilbibliothek \"Erich Weinert\")",
+  "ru": "Районная библиотека «Эрих Вайнерт» (Stadtteilbibliothek \"Erich Weinert\")"
+ },
+ "ddc64a35577d5f32": {
+  "en": "Erich Weinert district library, Helene-Weigel-Platz 4, 12681 Berlin",
+  "de": "Stadtteilbibliothek Erich Weinert, Helene-Weigel-Platz 4, 12681 Berlin",
+  "uk": "Районна бібліотека імені Еріха Вайнерта (Stadtteilbibliothek Erich Weinert), Helene-Weigel-Platz 4, 12681 Berlin",
+  "ru": "Районная библиотека Эриха Вайнерта (Stadtteilbibliothek Erich Weinert), Helene-Weigel-Platz 4, 12681 Berlin"
  }
 }
