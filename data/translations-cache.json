@@ -905,24 +905,6 @@
   "uk": "Райнікендорф-Західна районна бібліотека (Stadtteilbibliothek Reinickendorf-West)",
   "ru": "Районная библиотека Райникендорф-Вест (Stadtteilbibliothek Reinickendorf-West)"
  },
- "d5cd59b77ce076bd": {
-  "en": "Gaming Zone",
-  "de": "Gaming-Zone",
-  "uk": "Ігрова зона",
-  "ru": "Игровая зона"
- },
- "30011e1abbaa4cdc": {
-  "en": "Friedrich von Raumer district library, Dudenstraße 18-20, 10965 Berlin",
-  "de": "Stadtteilbibliothek Friedrich von Raumer, Dudenstraße 18-20, 10965 Berlin",
-  "uk": "Районна бібліотека імені Фрідріха фон Раумера (Stadtteilbibliothek Friedrich von Raumer), Dudenstraße 18-20, 10965 Berlin",
-  "ru": "Районная библиотека Фридриха фон Раумера (Stadtteilbibliothek Friedrich von Raumer), Dudenstraße 18-20, 10965 Berlin"
- },
- "1d2f22167662648e": {
-  "en": "Open work space",
-  "de": "Offener WerkRaum",
-  "uk": "Відкритий робочий простір",
-  "ru": "Открытое рабочее пространство"
- },
  "572e3b432fcc9d52": {
   "en": "Flashlight tour for families at the Berlin Aquarium",
   "de": "Taschenlampen-Tour für Familien im Aquarium Berlin",
@@ -1126,5 +1108,29 @@
   "de": "Stadtteilbibliothek Erich Weinert, Helene-Weigel-Platz 4, 12681 Berlin",
   "uk": "Районна бібліотека імені Еріха Вайнерта (Stadtteilbibliothek Erich Weinert), Helene-Weigel-Platz 4, 12681 Berlin",
   "ru": "Районная библиотека Эриха Вайнерта (Stadtteilbibliothek Erich Weinert), Helene-Weigel-Platz 4, 12681 Berlin"
+ },
+ "ee1200cee61b53e2": {
+  "en": "Reading and telling stories with volunteer readers in the Philipp Schaeffer Library",
+  "de": "Vorlesen und Erzählen mit ehrenamtlichen Vorleser*innen in der Philipp-Schaeffer-Bibliothek",
+  "uk": "Читання та розповідання історій з читачами-добровольцями в бібліотеці Філіпа Шеффера",
+  "ru": "Чтение и рассказ историй вместе с читателями-волонтерами в библиотеке Филиппа Шеффера."
+ },
+ "3683996f9578d8f1": {
+  "en": "Philipp Schaeffer Library, Brunnenstr. 181, 10119 Berlin",
+  "de": "Philipp-Schaeffer-Bibliothek, Brunnenstr. 181, 10119 Berlin",
+  "uk": "Бібліотека Філіпа Шеффера (Philipp-Schaeffer-Bibliothek), Brunnenstr. 181, 10119 Berlin",
+  "ru": "Библиотека Филиппа Шеффера (Philipp-Schaeffer-Bibliothek), Brunnenstr. 181, 10119 Berlin"
+ },
+ "31a07a8360d2081d": {
+  "en": "Exhibition: Berlin contemporary studio photography",
+  "de": "Ausstellung: Berliner zeitgenössische Studiofotografie",
+  "uk": "Виставка: берлінська студія сучасної фотографії",
+  "ru": "Выставка: Современная студийная фотография в Берлине"
+ },
+ "318fcd6452688326": {
+  "en": "Story box",
+  "de": "Geschichten-Kiste",
+  "uk": "Скринька історії",
+  "ru": "Коробка историй"
  }
 }
