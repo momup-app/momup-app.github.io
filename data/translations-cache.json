@@ -1132,5 +1132,53 @@
   "de": "Geschichten-Kiste",
   "uk": "Скринька історії",
   "ru": "Коробка историй"
+ },
+ "2fd88fcd4b67e6b3": {
+  "en": "Homework help for grades 1-6 Class",
+  "de": "Hausaufgabenhilfe für die 1.-6. Klasse",
+  "uk": "Допомога до домашнього завдання для 1-6 кл",
+  "ru": "Помощь в выполнении домашних заданий для 1-6 классов."
+ },
+ "103e8ed73de4bba9": {
+  "en": "Homework help for grades 3-6 Class",
+  "de": "Hausaufgabenhilfe für die 3.-6. Klasse",
+  "uk": "Допомога до домашнього завдання для 3-6 кл",
+  "ru": "Помощь в выполнении домашних заданий для 3-6 классов."
+ },
+ "7f9b382779a8f905": {
+  "en": "Kamishibai in the Margarete Kubicka Library",
+  "de": "Kamishibai in der Margarete-Kubicka-Bibliothek",
+  "uk": "Камішибай у бібліотеці Маргарети Кубіцької",
+  "ru": "Камишибай в библиотеке Маргарет Кубицкой"
+ },
+ "8ea7be09d6ed5311": {
+  "en": "Margarete Kubicka Library, Gutschmidtstr. 33, 12359 Berlin",
+  "de": "Margarete-Kubicka-Bibliothek, Gutschmidtstr. 33, 12359 Berlin",
+  "uk": "Бібліотека Маргарети Кубіцької (Margarete-Kubicka-Bibliothek), Gutschmidtstr. 33, 12359 Berlin",
+  "ru": "Библиотека Маргарет Кубицкой (Margarete-Kubicka-Bibliothek), Gutschmidtstr. 33, 12359 Berlin"
+ },
+ "52431520855f337a": {
+  "en": "Library meets neighborhood: crocheting and knitting together",
+  "de": "Bibliothek trifft Nachbarschaft: Gemeinsames Häkeln und Stricken",
+  "uk": "Бібліотека зустрічається з сусідством: в’яжемо гачком і спицями разом",
+  "ru": "Библиотека встречает соседей: вместе вяжем крючком и спицами"
+ },
+ "e9cb226888be9998": {
+  "en": "Reading to children",
+  "de": "Vorlesen für Kinder",
+  "uk": "Читання дітям",
+  "ru": "Чтение детям"
+ },
+ "b0e1453ddc7eaa82": {
+  "en": "Library \"Heinrich von Kleist\"",
+  "de": "Bibliothek \"Heinrich von Kleist\"",
+  "uk": "Бібліотека \"Генріх фон Клейст\" (Bibliothek \"Heinrich von Kleist\")",
+  "ru": "Библиотека «Генрих фон Клейст» (Bibliothek \"Heinrich von Kleist\")"
+ },
+ "341d4e763c515c52": {
+  "en": "Heinrich von Kleist Library, Havemannstr. 17b, 12689 Berlin",
+  "de": "Bibliothek Heinrich-von-Kleist, Havemannstr. 17b, 12689 Berlin",
+  "uk": "Бібліотека імені Генріха фон Клейста (Bibliothek Heinrich-von-Kleist), Havemannstr. 17b, 12689 Berlin",
+  "ru": "Библиотека Генриха фон Клейста (Bibliothek Heinrich-von-Kleist), Havemannstr. 17b, 12689 Berlin"
  }
 }
