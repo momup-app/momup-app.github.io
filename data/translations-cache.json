@@ -653,36 +653,6 @@
   "uk": "Бібліотека Антона Сафкова (Anton-Saefkow-Bibliothek), Anton-Saefkow-Platz 14, 10369 Berlin",
   "ru": "Библиотека Антона Саефкова (Anton-Saefkow-Bibliothek), Anton-Saefkow-Platz 14, 10369 Berlin"
  },
- "f037fd6c49005dcc": {
-  "en": "Advent & Christmas tours at Berlin Zoo",
-  "de": "Advents- & Weihnachtstouren im Zoo Berlin",
-  "uk": "Адвент і Різдвяні екскурсії в Берлінському зоопарку",
-  "ru": "Адвент- и рождественские туры в Берлинском зоопарке"
- },
- "312b5b998bf531c3": {
-  "en": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-  "de": "Zoo Berlin, Hardenbergplatz 8, 10787 Berlin",
-  "uk": "Берлінський зоопарк, Hardenbergplatz 8, 10787 Berlin",
-  "ru": "Зоопарк Берлина, Hardenbergplatz 8, 10787 Berlin"
- },
- "42298c0cd6ea2688": {
-  "en": "Advent & Christmas tours in the Berlin Zoo",
-  "de": "Advents-& Weihnachtstouren im Tierpark Berlin",
-  "uk": "Адвент і Різдвяні тури в Берлінському зоопарку",
-  "ru": "Адвент- и рождественские туры в Берлинском зоопарке"
- },
- "0809b91029d474cd": {
-  "en": "Tierpark Berlin-Friedrichsfelde GmbH",
-  "de": "Tierpark Berlin-Friedrichsfelde GmbH",
-  "uk": "Tierpark Berlin-Friedrichsfelde GmbH",
-  "ru": "Тирпарк Берлин-Фридрихсфельде ГмбХ"
- },
- "05fe4bf231a7995b": {
-  "en": "Berlin Zoo, Am Tierpark 125, 10319 Berlin",
-  "de": "Tierpark Berlin, Am Tierpark 125, 10319 Berlin",
-  "uk": "Берлінський зоопарк (Tierpark Berlin), Am Tierpark 125, 10319 Berlin",
-  "ru": "Берлинский зоопарк (Tierpark Berlin), Am Tierpark 125, 10319 Berlin"
- },
  "cfa9293601a3ed9e": {
   "en": "Tempelhof Library “Eva-Maria-Buch-Haus”, Götzstr. 8-12, 12099 Berlin",
   "de": "Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\", Götzstr. 8-12, 12099 Berlin",
@@ -1180,5 +1150,35 @@
   "de": "Bibliothek Heinrich-von-Kleist, Havemannstr. 17b, 12689 Berlin",
   "uk": "Бібліотека імені Генріха фон Клейста (Bibliothek Heinrich-von-Kleist), Havemannstr. 17b, 12689 Berlin",
   "ru": "Библиотека Генриха фон Клейста (Bibliothek Heinrich-von-Kleist), Havemannstr. 17b, 12689 Berlin"
+ },
+ "32ff943168c81c3b": {
+  "en": "Creative craft meeting with Carla Bertone",
+  "de": "Kreativer Basteltreff mit Carla Bertone",
+  "uk": "Творча реміснича зустріч з Карлою Бертоне",
+  "ru": "Творческая встреча с Карлой Бертоне"
+ },
+ "b3466e223324c06a": {
+  "en": "Make and play Switch Labo together",
+  "de": "Gemeinsam Switch Labo basteln und spielen",
+  "uk": "Робіть і грайте в Switch Labo разом",
+  "ru": "Создавайте и играйте в Switch Labo вместе"
+ },
+ "20f1dd7ce001a6fd": {
+  "en": "Tiergarten-South Library, Lützowstr. 27, 10785 Berlin",
+  "de": "Bibliothek Tiergarten-Süd, Lützowstr. 27, 10785 Berlin",
+  "uk": "Бібліотека Тіргартен-Південний (Bibliothek Tiergarten-Süd), Lützowstr. 27, 10785 Berlin",
+  "ru": "Библиотека Тиргартен-Юг (Bibliothek Tiergarten-Süd), Lützowstr. 27, 10785 Berlin"
+ },
+ "3892861b3d210b64": {
+  "en": "Reading hour with Lesewelt e.V. in the Adolf Reichwein Library",
+  "de": "Vorlesestunde mit Lesewelt e.V. in der Adolf-Reichwein-Bibliothek",
+  "uk": "Година читання з Lesewelt e.V. в бібліотеці Адольфа Райхвайна",
+  "ru": "Час чтения с Lesewelt e.V. в библиотеке Адольфа Райхвайна"
+ },
+ "1b265d6687d8c2ef": {
+  "en": "Adolf Reichwein Library (Schmargendorf Town Hall), Berkaer Platz 1, 14199 Berlin",
+  "de": "Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf), Berkaer Platz 1, 14199 Berlin",
+  "uk": "Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf), Berkaer Platz 1, 14199 Berlin",
+  "ru": "Библиотека Адольфа Райхвайна (ратуша Шмаргендорфа) (Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf)), Berkaer Platz 1, 14199 Berlin"
  }
 }
