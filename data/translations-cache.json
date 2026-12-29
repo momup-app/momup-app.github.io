@@ -599,12 +599,6 @@
   "uk": "Бібліотека Курта Тухольського (Kurt-Tucholsky-Bibliothek), Rostocker Str. 32b, 10553 Berlin",
   "ru": "Библиотека Курта Тухольского (Kurt-Tucholsky-Bibliothek), Rostocker Str. 32b, 10553 Berlin"
  },
- "1c425d3ea470b3b3": {
-  "en": "Reading Club",
-  "de": "Leseclub",
-  "uk": "Читацький клуб",
-  "ru": "Читательский клуб"
- },
  "1281c4ec806b49c4": {
   "en": "Kaulsdorf district center, Brodauer Straße 27-29, 12621 Berlin",
   "de": "Stadtteilzentrum Kaulsdorf, Brodauer Straße 27-29, 12621 Berlin",
@@ -689,12 +683,6 @@
   "uk": "DigiQuest",
   "ru": "ДигиКвест"
  },
- "8773741304f98735": {
-  "en": "Craft Monday",
-  "de": "Bastel-Montag",
-  "uk": "Ремісничий понеділок",
-  "ru": "Ремесленный понедельник"
- },
  "a7caf5123ec7d4ac": {
   "en": "Humboldt Library",
   "de": "Humboldt-Bibliothek",
@@ -724,24 +712,6 @@
   "de": "Drinnen oder Draußen Spielen",
   "uk": "Грайте в приміщенні або на вулиці",
   "ru": "Играйте в помещении или на улице"
- },
- "1f8bd5511e7a1506": {
-  "en": "Reading hour in the library at Schäfersee",
-  "de": "Vorlesestunde in der Bibliothek am Schäfersee",
-  "uk": "Година читання в бібліотеці на Шеферзеє",
-  "ru": "Час чтения в библиотеке Шеферзее"
- },
- "0b0a5ca67138ddc7": {
-  "en": "Library at Schäfersee, Markstr. 36, 13409 Berlin",
-  "de": "Bibliothek am Schäfersee, Markstr. 36, 13409 Berlin",
-  "uk": "Bibliothek am Schäfersee, Markstr. 36, 13409 Berlin",
-  "ru": "Библиотека в Шеферзее (Bibliothek am Schäfersee), Markstr. 36, 13409 Berlin"
- },
- "3f3663834895e2d0": {
-  "en": "Reading hour in the library in the Märkischesviertel",
-  "de": "Vorlesestunde in der Bibliothek im Märkischen Viertel",
-  "uk": "Година читання в бібліотеці в Märkischesviertel",
-  "ru": "Час чтения в библиотеке в Меркишесфиртеле"
  },
  "c4233b2f72fc4d5a": {
   "en": "Heinrich Böll Library, Greifswalder Straße 87, 10409 Berlin",
@@ -916,12 +886,6 @@
   "de": "Neukölln",
   "uk": "Neukölln",
   "ru": "Нойкёльн"
- },
- "02b37c3e8289a7d8": {
-  "en": "Creative afternoon tea",
-  "de": "Kreativer Nachmittagstee",
-  "uk": "Креативний полуденок",
-  "ru": "Креативное послеобеденное чаепитие"
  },
  "6dca77e6686a9a95": {
   "en": "Story time in the Dietrich Bonhoeffer Library",
@@ -1180,5 +1144,59 @@
   "de": "Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf), Berkaer Platz 1, 14199 Berlin",
   "uk": "Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf), Berkaer Platz 1, 14199 Berlin",
   "ru": "Библиотека Адольфа Райхвайна (ратуша Шмаргендорфа) (Adolf-Reichwein-Bibliothek (Rathaus Schmargendorf)), Berkaer Platz 1, 14199 Berlin"
+ },
+ "d05daa91341f639e": {
+  "en": "Parent consultation hours: cell phone, social media etc. - in the Ingeborg Drewitz Library",
+  "de": "Elternsprechstunde: Handy, Social Media und Co - in der Ingeborg-Drewitz-Bibliothek",
+  "uk": "Години консультацій для батьків: мобільний телефон, соціальні мережі тощо - у бібліотеці Інґеборґ Древіц",
+  "ru": "Часы консультаций для родителей: мобильный телефон, социальные сети и т. д. – в библиотеке Ингеборг Древиц."
+ },
+ "861a789d1ccd3ae6": {
+  "en": "Reading lessons with Lesewelt Berlin e.V. in the Schiller Library",
+  "de": "Vorlesestunden mit Lesewelt Berlin e.V. in der Schiller-Bibliothek",
+  "uk": "Уроки читання з Lesewelt Berlin e.V. в бібліотеці Шиллера",
+  "ru": "Уроки чтения с Lesewelt Berlin e.V. в библиотеке Шиллера"
+ },
+ "be7e255aefad0c6b": {
+  "en": "We read aloud in the Mark Twain Library",
+  "de": "Wir lesen vor in der Mark-Twain-Bibliothek",
+  "uk": "Ми читаємо вголос у бібліотеці Марка Твена",
+  "ru": "Читаем вслух в библиотеке Марка Твена"
+ },
+ "e2576cecd18b938c": {
+  "en": "Mark Twain District Central Library",
+  "de": "Bezirkszentralbibliothek \"Mark Twain\"",
+  "uk": "Центральна районна бібліотека імені Марка Твена (Bezirkszentralbibliothek \"Mark Twain\")",
+  "ru": "Центральная районная библиотека Марка Твена (Bezirkszentralbibliothek \"Mark Twain\")"
+ },
+ "ee824c7345d02ccd": {
+  "en": "Mark Twain Library / District Central Library, Marzahner Promenade 52-54, 12679 Berlin",
+  "de": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek, Marzahner Promenade 52-54, 12679 Berlin",
+  "uk": "Бібліотека Марка Твена / ЦБС району (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin",
+  "ru": "Библиотека Марка Твена / Центральная районная библиотека (Mark-Twain-Bibliothek / Bezirkszentralbibliothek), Marzahner Promenade 52-54, 12679 Berlin"
+ },
+ "885bde6aa1be6fee": {
+  "en": "Picture book cinema in the Bruno Lösche Library",
+  "de": "Bilderbuchkino in der Bruno-Lösche-Bibliothek",
+  "uk": "Кінотеатр з картинками в бібліотеці Бруно Леше",
+  "ru": "Кинотеатр с картинками в библиотеке Бруно Лёше"
+ },
+ "150ce624c56e49c8": {
+  "en": "Reading lesson from Lesewelt Berlin e.V. for children in the Ingeborg Drewitz Library",
+  "de": "Vorlesestunde von Lesewelt Berlin e.V. für Kinder in der Ingeborg-Drewitz-Bibliothek",
+  "uk": "Урок читання від Lesewelt Berlin e.V. для дітей у бібліотеці Інґеборґ Древіц",
+  "ru": "Урок чтения от Lesewelt Berlin e.V. для детей в библиотеке Ингеборги Древиц"
+ },
+ "406bee30976abf78": {
+  "en": "Reading hour with Lesewelt e.V. in the Eberhard Alexander Burgh Library",
+  "de": "Vorlesestunde mit Lesewelt e.V. in der Eberhard-Alexander-Burgh-Bibliothek",
+  "uk": "Година читання з Lesewelt e.V. в бібліотеці Еберхарда Олександра Берга",
+  "ru": "Час чтения с Lesewelt e.V. в библиотеке Эберхарда Александра Бурга"
+ },
+ "296e691113a0b0cc": {
+  "en": "Eberhard Alexander Burgh Library, Rüdesheimer Str. 14, 14197 Berlin",
+  "de": "Eberhard-Alexander-Burgh-Bibliothek, Rüdesheimer Str. 14, 14197 Berlin",
+  "uk": "Бібліотека Еберхарда Олександра Берга (Eberhard-Alexander-Burgh-Bibliothek), Rüdesheimer Str. 14, 14197 Berlin",
+  "ru": "Библиотека Эберхарда Александра Бурга (Eberhard-Alexander-Burgh-Bibliothek), Rüdesheimer Str. 14, 14197 Berlin"
  }
 }
