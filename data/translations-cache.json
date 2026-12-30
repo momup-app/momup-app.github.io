@@ -749,12 +749,6 @@
   "uk": "Відкрита група спицями та гачком",
   "ru": "Открытая группа вязания спицами и крючком."
  },
- "5c88bc3fa9a33e61": {
-  "en": "Dad and child play afternoon",
-  "de": "Papa und Kind Spielnachmittag",
-  "uk": "Тато і дитина грають вдень",
-  "ru": "Папа и ребенок играют днем"
- },
  "8f0a62736d938b94": {
   "en": "Reading to children in the Hansa Library",
   "de": "Vorlesen für Kinder in der Hansabibliothek",
@@ -1210,5 +1204,101 @@
   "de": "Stadtteilbibliothek Karow, Achillesstraße 77, 13125 Berlin",
   "uk": "Карівська районна бібліотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin",
   "ru": "Каровская районная библиотека (Stadtteilbibliothek Karow), Achillesstraße 77, 13125 Berlin"
+ },
+ "877c4d162ef17ea6": {
+  "en": "Toy swap afternoon – swap, discover, share joy!",
+  "de": "Spielzeugtausch-Nachmittag – Tauschen, entdecken, Freude teilen!",
+  "uk": "День обміну іграшками – обмінюйтеся, відкривайте, діліться радістю!",
+  "ru": "День обмена игрушками – меняйтесь, открывайте, делитесь радостью!"
+ },
+ "3be77789d12b2cd0": {
+  "en": "Family café in the Ingeborg Drewitz Library",
+  "de": "Familiencafé in der Ingeborg-Drewitz-Bibliothek",
+  "uk": "Сімейне кафе в бібліотеці Інгеборг Древіц",
+  "ru": "Семейное кафе в библиотеке Ингеборги Древиц."
+ },
+ "0233b0a2f6d42184": {
+  "en": "Chess in the Margarete Kubicka Library",
+  "de": "Schach in der Margarete-Kubicka-Bibliothek",
+  "uk": "Шахи в бібліотеці Маргарети Кубіцької",
+  "ru": "Шахматы в библиотеке Маргарет Кубицкой"
+ },
+ "ec23faed0f207d7d": {
+  "en": "Join us Wednesday - VR glasses",
+  "de": "MitMachMittwoch - VR-Brille",
+  "uk": "Приєднуйтесь до нас у середу - VR окуляри",
+  "ru": "Присоединяйтесь к нам в среду - очки VR"
+ },
+ "fc1400295ffc052c": {
+  "en": "Office for Further Education and Culture, Department of Art and Culture",
+  "de": "Amt für Weiterbildung und Kultur, Fachbereich Kunst und Kultur",
+  "uk": "Управління додаткової освіти і культури відділу мистецтва і культури (Amt für Weiterbildung und Kultur, Fachbereich Kunst und Kultur)",
+  "ru": "Управление дополнительного образования и культуры, Департамент искусства и культуры (Amt für Weiterbildung und Kultur, Fachbereich Kunst und Kultur)"
+ },
+ "8e4d626b046062ce": {
+  "en": "Kurt Tucholsky Library, Esmarchstraße 18 Esmarchstraße 18, 10407 Berlin",
+  "de": "Kurt-Tucholsky-Bibliothek, Esmarchstraße 18 Esmarchstraße 18, 10407 Berlin",
+  "uk": "Бібліотека Курта Тухольського (Kurt-Tucholsky-Bibliothek), Esmarchstraße 18 Esmarchstraße 18, 10407 Berlin",
+  "ru": "Библиотека Курта Тухольского (Kurt-Tucholsky-Bibliothek), Esmarchstraße 18 Esmarchstraße 18, 10407 Berlin"
+ },
+ "163637dcc484b099": {
+  "en": "Animated Drawings",
+  "de": "Animierte Zeichnungen",
+  "uk": "Анімовані малюнки",
+  "ru": "Анимированные Рисунки"
+ },
+ "c2b895721f46db35": {
+  "en": "Janusz-Korczak-Bibliothek, Berliner Straße 120/121, 13187 Berlin",
+  "de": "Janusz-Korczak-Bibliothek, Berliner Straße 120/121, 13187 Berlin",
+  "uk": "Бібліотека Януша-Корчака, Berliner Straße 120/121, 13187 Berlin",
+  "ru": "Януш-Корчак-Библиотека, Berliner Straße 120/121, 13187 Berlin"
+ },
+ "0296b780fe5f729a": {
+  "en": "Colorfully creative! Discover stories – experience art!",
+  "de": "Kunterbunt kreativ! Geschichten entdecken – Kunst erleben!",
+  "uk": "Барвистий креатив! Відкривайте історії – відчувайте мистецтво!",
+  "ru": "Красочный креатив! Откройте для себя истории – испытайте искусство!"
+ },
+ "26b96c628ebde2ad": {
+  "en": "Library at the water tower, Prenzlauer Allee 227-228, 10405 Berlin Berlin",
+  "de": "Bibliothek am Wasserturm, Prenzlauer Allee 227-228, 10405 Berlin Berlin",
+  "uk": "Бібліотека на водонапірній башті (Bibliothek am Wasserturm), Prenzlauer Allee 227-228, 10405 Berlin Berlin",
+  "ru": "Библиотека у водонапорной башни (Bibliothek am Wasserturm), Prenzlauer Allee 227-228, 10405 Berlin Berlin"
+ },
+ "31963d9c9ac1b806": {
+  "en": "Examination help for students",
+  "de": "Prüfungshilfe für Schüler:innen",
+  "uk": "Екзаменаційна допомога студентам",
+  "ru": "Помощь студентам на экзамене"
+ },
+ "74e740ac769f9a30": {
+  "en": "Reading hour with Lesewelt e.V. in the Ingeborg Bachmann Library",
+  "de": "Vorlesestunde mit Lesewelt e.V. in der Ingeborg-Bachmann-Bibliothek",
+  "uk": "Година читання з Lesewelt e.V. в бібліотеці Інґеборґ Бахман",
+  "ru": "Час чтения с Lesewelt e.V. в библиотеке Ингеборги Бахманн"
+ },
+ "5768fd047288e726": {
+  "en": "Reading World Berlin e. v.",
+  "de": "Lesewelt Berlin e. V.",
+  "uk": "Reading World Berlin e. v. (Lesewelt Berlin e. V.)",
+  "ru": "Чтение World Berlin e. в. (Lesewelt Berlin e. V.)"
+ },
+ "38807995f4fbf697": {
+  "en": "Reading hour with Lesewelt e.V. in the Johanna Moosdorf Library",
+  "de": "Vorlesestunde mit Lesewelt e.V. in der Johanna-Moosdorf-Bibliothek",
+  "uk": "Година читання з Lesewelt e.V. в бібліотеці Йоганни Моосдорф",
+  "ru": "Час чтения с Lesewelt e.V. в библиотеке Йоханны Моосдорф"
+ },
+ "fee0ce82c44f5b53": {
+  "en": "Johanna Moosdorf Library (Neuwestend district library), Westendallee 45, 14052 Berlin",
+  "de": "Johanna-Moosdorf- Bibliothek (Stadtteil- bibliothek Neuwestend), Westendallee 45, 14052 Berlin",
+  "uk": "Бібліотека Йоганни Моосдорф (районна бібліотека Нойвестенд) (Johanna-Moosdorf- Bibliothek (Stadtteil- bibliothek Neuwestend)), Westendallee 45, 14052 Berlin",
+  "ru": "Библиотека Йоханны Моосдорф (районная библиотека Нойвестенд) (Johanna-Moosdorf- Bibliothek (Stadtteil- bibliothek Neuwestend)), Westendallee 45, 14052 Berlin"
+ },
+ "3a4ba560d0915b8f": {
+  "en": "makerKids – programming with LEGO",
+  "de": "makerKids – Programmieren mit LEGO",
+  "uk": "makerKids – програмування з LEGO",
+  "ru": "makerKids – программирование с помощью LEGO"
  }
 }
