@@ -509,12 +509,6 @@
   "uk": "Бібліотека в Луїзенбаді (Bibliothek am Luisenbad), Badstraße 39, 13357 Berlin",
   "ru": "Библиотека в Луизенбаде (Bibliothek am Luisenbad), Badstraße 39, 13357 Berlin"
  },
- "dedaff4ef1089e52": {
-  "en": "Stadtbibliothek Tempelhof-Schöneberg",
-  "de": "Stadtbibliothek Tempelhof-Schöneberg",
-  "uk": "Міська бібліотека Темпельхоф-Шенеберг (Stadtbibliothek Tempelhof-Schöneberg)",
-  "ru": "Городская библиотека Темпельхоф-Шёнеберг (Stadtbibliothek Tempelhof-Schöneberg)"
- },
  "496a686554a2b9da": {
   "en": "Tempelhof-Schöneberg",
   "de": "Tempelhof-Schöneberg",
@@ -556,18 +550,6 @@
   "de": "Heinrich-Schulz- Bibliothek, Otto-Suhr-Allee 98, 10585 Berlin",
   "uk": "Бібліотека імені Генріха Шульца (Heinrich-Schulz- Bibliothek), Otto-Suhr-Allee 98, 10585 Berlin",
   "ru": "Библиотека Генриха Шульца (Heinrich-Schulz- Bibliothek), Otto-Suhr-Allee 98, 10585 Berlin"
- },
- "3189fcb7cf77b5dc": {
-  "en": "Schöneberg Library “Theodor Heuss Library”, Hauptstraße 40, 10827 Berlin",
-  "de": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\", Hauptstraße 40, 10827 Berlin",
-  "uk": "Бібліотека Шенеберга «Бібліотека Теодора Гайсса» (Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"), Hauptstraße 40, 10827 Berlin",
-  "ru": "Библиотека Шенеберга «Библиотека Теодора Хойсса» (Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"), Hauptstraße 40, 10827 Berlin"
- },
- "17b0c6fbc57f2934": {
-  "en": "Exhibition “Mobile Children” in the Schöneberg Library",
-  "de": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg",
-  "uk": "Виставка «Мобільні діти» в бібліотеці Шенеберга",
-  "ru": "Выставка «Мобильные дети» в библиотеке Шёнеберга"
  },
  "9557eb110647f7c6": {
   "en": "Bruno Lösche Library, Perleberger Str. 33, 10559 Berlin",
@@ -803,12 +785,6 @@
   "uk": "Іноді середа (середа)",
   "ru": "Иногда среда (среда)"
  },
- "05a10cb9240e8bb9": {
-  "en": "Workshop: Sashiko and Boro",
-  "de": "Workshop: Sashiko und Boro",
-  "uk": "Майстер-клас: Сашико і Боро",
-  "ru": "Мастер-класс: Сашико и Боро"
- },
  "6d518ab9ee68aaa6": {
   "en": "Open Go group",
   "de": "Offene Go-Gruppe",
@@ -857,12 +833,6 @@
   "uk": "Майстерні суботи для сімей у бібліотеці Гумбольдта",
   "ru": "Мастерские субботы для всей семьи в библиотеке Гумбольдта"
  },
- "466c26ac3ef5be09": {
-  "en": "Doing a puzzle together in the Gertrud Haß Library",
-  "de": "Gemeinsam Puzzeln in der Gertrud-Haß-Bibliothek",
-  "uk": "Складаємо головоломку разом у бібліотеці Гертруди Гасс",
-  "ru": "Вместе собираем головоломку в библиотеке Гертруды Хасс."
- },
  "a77386e3cf0d3339": {
   "en": "Neukölln City Library",
   "de": "Stadtbibliothek Neukölln",
@@ -898,12 +868,6 @@
   "de": "Spielen nach der Schule",
   "uk": "Ігри після школи",
   "ru": "После школы игры"
- },
- "6f9c75e3d8ac8bdc": {
-  "en": "Reading aloud with the Kamishibai",
-  "de": "Vorlesen mit dem Kamishibai",
-  "uk": "Читання вголос з камішибаєм",
-  "ru": "Чтение вслух с Камишибаем"
  },
  "2716401d8d110a56": {
   "en": "Open chess meeting",
@@ -1300,5 +1264,71 @@
   "de": "makerKids – Programmieren mit LEGO",
   "uk": "makerKids – програмування з LEGO",
   "ru": "makerKids – программирование с помощью LEGO"
+ },
+ "1f9f9567af2ff9e1": {
+  "en": "Reading to children in the Bruno Lösche Library",
+  "de": "Vorlesen für Kinder in der Bruno-Lösche-Bibliothek",
+  "uk": "Читання дітям у бібліотеці Бруно Леше",
+  "ru": "Чтение детям в библиотеке Бруно Лёше"
+ },
+ "0e3fc104a9be45d4": {
+  "en": "Crafts for children in the Heinrich Schulz Library",
+  "de": "Basteln für Kinder in der Heinrich-Schulz-Bibliothek",
+  "uk": "Рукоділля для дітей у бібліотеці імені Генріха Шульца",
+  "ru": "Поделки для детей в библиотеке Генриха Шульца"
+ },
+ "40aa892b2cab2925": {
+  "en": "\"Night at the Museum\" flashlight tours",
+  "de": "\"Nachts im Museum\" Taschenlampenführungen",
+  "uk": "Ліхтарикові екскурсії «Ніч у музеї».",
+  "ru": "Экскурсии с фонариками «Ночь в музее»"
+ },
+ "41b530468f596b5b": {
+  "en": "Spandau Citadel, Treffpunkt im Torhaus Am Juliusturm 64, 13599 Berlin",
+  "de": "Zitadelle Spandau, Treffpunkt im Torhaus Am Juliusturm 64, 13599 Berlin",
+  "uk": "Цитадель Шпандау (Zitadelle Spandau), Treffpunkt im Torhaus Am Juliusturm 64, 13599 Berlin",
+  "ru": "Цитадель Шпандау (Zitadelle Spandau), Treffpunkt im Torhaus Am Juliusturm 64, 13599 Berlin"
+ },
+ "a2bfa26da00949af": {
+  "en": "Parent-child meeting",
+  "de": "Eltern-Kind-Treff",
+  "uk": "Батьківсько-дитячі збори",
+  "ru": "Родительско-детская встреча"
+ },
+ "571c8b322b2e7a50": {
+  "en": "Bettina von Arnim Library, Office for Further Education and Culture",
+  "de": "Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur",
+  "uk": "Бібліотека Беттіни фон Арнім, Управління додаткової освіти та культури (Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur)",
+  "ru": "Библиотека Беттины фон Арним, Управление дальнейшего образования и культуры (Bettina-von Arnim-Bibliothek, Amt für Weiterbildung und Kultur)"
+ },
+ "60883a04961de256": {
+  "en": "Bettina von Arnim Library, Schönhauser Allee 75, 10439 Berlin",
+  "de": "Bettina-von-Arnim-Bibliothek, Schönhauser Allee 75, 10439 Berlin",
+  "uk": "Бібліотека Беттіни фон Арнім (Bettina-von-Arnim-Bibliothek), Schönhauser Allee 75, 10439 Berlin",
+  "ru": "Библиотека Беттины фон Арним (Bettina-von-Arnim-Bibliothek), Schönhauser Allee 75, 10439 Berlin"
+ },
+ "c37e3c315b20f5c6": {
+  "en": "Craft afternoon in the “Heinrich von Kleist” library",
+  "de": "Bastelnachmittag in der „Heinrich von Kleist“ Bibliothek",
+  "uk": "Ремісничий день у бібліотеці «Генріх фон Кляйст».",
+  "ru": "Ремесленный день в библиотеке Генриха фон Клейста"
+ },
+ "dc88b6007df32a8e": {
+  "en": "LEGO afternoon",
+  "de": "LEGO-Nachmittag",
+  "uk": "Лего вдень",
+  "ru": "Лего после полудня"
+ },
+ "17bd923790ba2c34": {
+  "en": "District library book, Wiltbergstraße 19, 13125 Berlin",
+  "de": "Stadtteilbibliothek Buch, Wiltbergstraße 19, 13125 Berlin",
+  "uk": "Книга районної бібліотеки (Stadtteilbibliothek Buch), Wiltbergstraße 19, 13125 Berlin",
+  "ru": "Книга районной библиотеки (Stadtteilbibliothek Buch), Wiltbergstraße 19, 13125 Berlin"
+ },
+ "86883c93c57c6988": {
+  "en": "Toy swap",
+  "de": "Spielzeugtausch",
+  "uk": "Обмін іграшками",
+  "ru": "Обмен игрушками"
  }
 }
