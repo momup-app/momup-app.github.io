@@ -443,18 +443,6 @@
   "uk": "Беріть із собою зимові куртки, зимові штани та черевики та беріть те, що підходить. Залишки йдуть до місцевої благодійної організації.",
   "ru": "Возьмите с собой переросшие зимние куртки, зимние штаны и ботинки и возьмите то, что подходит. Остатки идут в местную благотворительную организацию."
  },
- "cee528f6512a5b4c": {
-  "en": "Traveling exhibition “Neu-Hohenschönhausen in miniature format”",
-  "de": "Wanderausstellung „Neu-Hohenschönhausen im Miniaturformat“",
-  "uk": "Пересувна виставка «Neu-Hohenschönhausen у мініатюрному форматі»",
-  "ru": "Передвижная выставка «Ной-Хоэншёнхаузен в миниатюрном формате»"
- },
- "881463ee9fd29ffb": {
-  "en": "Berlin-Lichtenberg Youth Welfare Office, Große-Leege-Str. 103, 13053 Berlin",
-  "de": "Jugendamt Berlin-Lichtenberg, Große-Leege-Str. 103, 13053 Berlin",
-  "uk": "Управління у справах молоді Берлін-Ліхтенберг (Jugendamt Berlin-Lichtenberg), Große-Leege-Str. 103, 13053 Berlin",
-  "ru": "Управление по делам молодежи Берлин-Лихтенберг (Jugendamt Berlin-Lichtenberg), Große-Leege-Str. 103, 13053 Berlin"
- },
  "32eada82df75745c": {
   "en": "Lichtenberg",
   "de": "Lichtenberg",
@@ -580,12 +568,6 @@
   "de": "Kurt-Tucholsky-Bibliothek, Rostocker Str. 32b, 10553 Berlin",
   "uk": "Бібліотека Курта Тухольського (Kurt-Tucholsky-Bibliothek), Rostocker Str. 32b, 10553 Berlin",
   "ru": "Библиотека Курта Тухольского (Kurt-Tucholsky-Bibliothek), Rostocker Str. 32b, 10553 Berlin"
- },
- "1281c4ec806b49c4": {
-  "en": "Kaulsdorf district center, Brodauer Straße 27-29, 12621 Berlin",
-  "de": "Stadtteilzentrum Kaulsdorf, Brodauer Straße 27-29, 12621 Berlin",
-  "uk": "Районний центр Каульсдорф (Stadtteilzentrum Kaulsdorf), Brodauer Straße 27-29, 12621 Berlin",
-  "ru": "Районный центр Каульсдорф (Stadtteilzentrum Kaulsdorf), Brodauer Straße 27-29, 12621 Berlin"
  },
  "4c4e412dc0dfa3ef": {
   "en": "Office for Further Education and Culture, Kurt Tucholsky Library",
@@ -719,12 +701,6 @@
   "uk": "Бібліотека центру Вільгельма Лібкнехта / Намік Кемаль (Mittelpunktbibliothek Wilhelm Liebknecht / Namık Kemal), Adalbertstraße 2, 10999 Berlin",
   "ru": "Центральная библиотека Вильгельма Либкнехта / Намик Кемаль (Mittelpunktbibliothek Wilhelm Liebknecht / Namık Kemal), Adalbertstraße 2, 10999 Berlin"
  },
- "cec13e972308a571": {
-  "en": "Playgroups in the children's café of the Kaulsdorf district center",
-  "de": "Krabbelgruppen im Kindercafé des Stadtteilzentrums Kaulsdorf",
-  "uk": "Ігрові групи в дитячому кафе районного центру Каульсдорф",
-  "ru": "Игровые группы в детском кафе райцентра Каульсдорф"
- },
  "8840434728bc236e": {
   "en": "Open knitting and crochet group",
   "de": "Offene Strick– und Häkelgruppe",
@@ -796,24 +772,6 @@
   "de": "Bezirkszentralbibliothek Pablo Neruda, Frankfurter Allee 14A, 10247 Berlin",
   "uk": "Районна центральна бібліотека імені Пабло Неруди (Bezirkszentralbibliothek Pablo Neruda), Frankfurter Allee 14A, 10247 Berlin",
   "ru": "Центральная библиотека района Пабло Неруда (Bezirkszentralbibliothek Pablo Neruda), Frankfurter Allee 14A, 10247 Berlin"
- },
- "7df59d15006391a0": {
-  "en": "Open robotics afternoon in the Humboldt Library",
-  "de": "Offener Robotik-Nachmittag in der Humboldt-Bibliothek",
-  "uk": "Відкритий день робототехніки в Гумбольдтській бібліотеці",
-  "ru": "Открытый день робототехники в библиотеке Гумбольдта"
- },
- "62663697d0760f74": {
-  "en": "Reading hour in the Reinickendorf-West district library",
-  "de": "Vorlesestunde in der Stadtteilbibliothek Reinickendorf-West",
-  "uk": "Година читання в районній бібліотеці Райнікендорф-Вест",
-  "ru": "Час чтения в районной библиотеке Райникендорф-Вест"
- },
- "5dd90e5dacc2bac6": {
-  "en": "Reinickendorf-West district library",
-  "de": "Stadtteilbibliothek Reinickendorf-West",
-  "uk": "Райнікендорф-Західна районна бібліотека (Stadtteilbibliothek Reinickendorf-West)",
-  "ru": "Районная библиотека Райникендорф-Вест (Stadtteilbibliothek Reinickendorf-West)"
  },
  "572e3b432fcc9d52": {
   "en": "Flashlight tour for families at the Berlin Aquarium",
@@ -1330,5 +1288,29 @@
   "de": "Spielzeugtausch",
   "uk": "Обмін іграшками",
   "ru": "Обмен игрушками"
+ },
+ "1c3370bd1578e59f": {
+  "en": "Curtain up: podium heroes",
+  "de": "Vorhang auf: Podesthelden",
+  "uk": "Завіса вгору: герої подіуму",
+  "ru": "Занавес поднят: герои подиума"
+ },
+ "fc0aa067124fcb21": {
+  "en": "Fit for the exam – MSA, thesis & 5th PK",
+  "de": "Fit für die Prüfung – MSA, Facharbeit & 5. PK",
+  "uk": "Підходить для іспиту – MSA, дисертація та 5-й ПК",
+  "ru": "Готовность к экзамену – MSA, диссертация и 5-й ПК"
+ },
+ "7b6f800b2717ee6e": {
+  "en": "VR afternoon",
+  "de": "VR-Nachmittag",
+  "uk": "VR після обіду",
+  "ru": "VR днем"
+ },
+ "0463a847ff6d8135": {
+  "en": "Reading mice: story time for children",
+  "de": "Lesemäuse: Geschichtenzeit für Kinder",
+  "uk": "Читання мишей: час казок для дітей",
+  "ru": "Читающие мышки: время сказок для детей"
  }
 }
