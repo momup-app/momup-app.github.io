@@ -773,18 +773,6 @@
   "uk": "Районна центральна бібліотека імені Пабло Неруди (Bezirkszentralbibliothek Pablo Neruda), Frankfurter Allee 14A, 10247 Berlin",
   "ru": "Центральная библиотека района Пабло Неруда (Bezirkszentralbibliothek Pablo Neruda), Frankfurter Allee 14A, 10247 Berlin"
  },
- "572e3b432fcc9d52": {
-  "en": "Flashlight tour for families at the Berlin Aquarium",
-  "de": "Taschenlampen-Tour für Familien im Aquarium Berlin",
-  "uk": "Тур із ліхтариком для сімей у Берлінський акваріум",
-  "ru": "Экскурсия с фонариком для всей семьи в Берлинском аквариуме"
- },
- "5ecd0375693bf4c7": {
-  "en": "Aquarium Berlin, Budapester Straße 32, 10787 Berlin",
-  "de": "Aquarium Berlin, Budapester Straße 32, 10787 Berlin",
-  "uk": "Берлінський акваріум, Budapester Straße 32, 10787 Berlin",
-  "ru": "Аквариум Берлина, Budapester Straße 32, 10787 Berlin"
- },
  "d1fcea499e4ef6b0": {
   "en": "Tinkering Saturdays for families in the Humboldt Library",
   "de": "Tüftel-Samstage für Familien in der Humboldt-Bibliothek",
@@ -1312,5 +1300,35 @@
   "de": "Lesemäuse: Geschichtenzeit für Kinder",
   "uk": "Читання мишей: час казок для дітей",
   "ru": "Читающие мышки: время сказок для детей"
+ },
+ "a71c7eafb0fc4dca": {
+  "en": "Reading to children in the Tiergarten-Süd library",
+  "de": "Vorlesen für Kinder in der Bibliothek Tiergarten-Süd",
+  "uk": "Читання дітям у бібліотеці Tiergarten-Süd",
+  "ru": "Чтение детям в библиотеке Тиргартен-Зюд"
+ },
+ "ae5c0c4bcc0de1b9": {
+  "en": "Picture book cinema in the Lichtenrade library",
+  "de": "Bilderbuchkino in der Bibliothek Lichtenrade",
+  "uk": "Кінотеатр у бібліотеці Lichtenrade",
+  "ru": "Кинотеатр с картинками в библиотеке Лихтенраде"
+ },
+ "dedaff4ef1089e52": {
+  "en": "Stadtbibliothek Tempelhof-Schöneberg",
+  "de": "Stadtbibliothek Tempelhof-Schöneberg",
+  "uk": "Міська бібліотека Темпельхоф-Шенеберг",
+  "ru": "Городская библиотека Темпельхоф-Шёнеберг"
+ },
+ "ffc776b5f2a1dab3": {
+  "en": "Lichtenrade Library, Alte Mälzerei | Steinstr. 41, 12307 Berlin",
+  "de": "Bibliothek Lichtenrade, Alte Mälzerei | Steinstr. 41, 12307 Berlin",
+  "uk": "Бібліотека Ліхтенраде (Bibliothek Lichtenrade), Alte Mälzerei | Steinstr. 41, 12307 Berlin",
+  "ru": "Библиотека Лихтенраде (Bibliothek Lichtenrade), Alte Mälzerei | Steinstr. 41, 12307 Berlin"
+ },
+ "7df59d15006391a0": {
+  "en": "Open robotics afternoon in the Humboldt Library",
+  "de": "Offener Robotik-Nachmittag in der Humboldt-Bibliothek",
+  "uk": "Відкритий день робототехніки в Гумбольдтській бібліотеці",
+  "ru": "Открытый день робототехники в библиотеке Гумбольдта"
  }
 }
